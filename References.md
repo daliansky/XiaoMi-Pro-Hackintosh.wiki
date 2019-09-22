@@ -79,3 +79,16 @@
 
 - [[Guide] Xiaomi Mi Notebook Pro High Sierra 10.13.6](https://www.tonymacx86.com/threads/guide-xiaomi-mi-notebook-pro-high-sierra-10-13-6.242724)
 - [macOS安装教程兼小米Pro安装过程记录](https://blog.daliansky.net/MacOS-installation-tutorial-XiaoMi-Pro-installation-process-records.html)
+
+
+## Special Thanks to
+
+- [FallenChromium](https://github.com/FallenChromium), [jackxuechen](https://github.com/jackxuechen), [Javmain](https://github.com/javmain), [johnnync13](https://github.com/johnnync13), [Menchen](https://github.com/Menchen), [Pasi-Studio](https://github.com/Pasi-Studio), and [qeeqez](https://github.com/qeeqez)
+
+
+## Other
+
+- [hieplpvip](https://github.com/hieplpvip)
+  - [ASUS-ZENBOOK-HACKINTOSH](https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH)
+- [syscl](https://github.com/syscl)
+  - [XPS9350-macOS](https://github.com/syscl/XPS9350-macOS)
