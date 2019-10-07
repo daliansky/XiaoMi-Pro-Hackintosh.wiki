@@ -3,7 +3,7 @@
 - [Acidanthera](https://github.com/acidanthera)
   - [OpenCore](https://github.com/acidanthera/OpenCorePkg)
 - [apianti](https://sourceforge.net/u/apianti), [blackosx](https://sourceforge.net/u/blackosx), [blusseau](https://sourceforge.net/u/blusseau), [dmazar](https://sourceforge.net/u/dmazar), and [slice2009](https://sourceforge.net/u/slice2009)
-  - [Clover](https://sourceforge.net/projects/cloverefiboot)
+  - [Clover](https://github.com/CloverHackyColor/CloverBootloader)
 
 
 ## General Guides
