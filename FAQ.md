@@ -27,8 +27,12 @@ A: Many people met this problem by using the new version of `AptioMemoryFix.efi`
 
 A: It is not recommended to enable `FileVault`. You can press Fn + F3 in the Clover boot page and choose the icon with `FileVault`. Then you can boot in the system and disable `FileVault`.
 
+<b>Q: The screen turns to black and has no response during the updating process</b>
+
+A: If you have black screen for five minutes and get no response from the device, please force restart your laptop(Long press power button) and choose `Boot macOS Install from ~` entry.
+
 ## HDMI
-<b>Q: Internal screen turns to black when plug in an external monitor</b>
+<b>Q: Internal screen turns to black when plugging in an external monitor</b>
 
 A: To be honest, I have no idea why this happens, maybe related to framebuffer pipe. A workaround is to close the lids for about five seconds and reopen it.
 
