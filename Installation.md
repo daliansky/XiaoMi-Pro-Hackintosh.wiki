@@ -1,9 +1,9 @@
 ## Before Install
 
 - This is a Windows instruction
-- This instruction includes a bunch of software, I am not sure whether they are safe or not
+- This instruction includes a bunch of software, and I am not sure whether they are safe or not
 - <b>Make sure your SSD is not PM981.</b> You have to install macOS on a hard disk other than PM981.
-  - `PM981` SSD's serial number starts with `MZVLB`, and `PM961` SSD's serial number starts with `MZVLW`.
+  - `PM981` SSD's serial number starts with `MZVLB`, and `PM961` SSD's serial number begins with `MZVLW`.
 
 - Please refer to the detailed installation tutorial [Xiaomi Mi Notebook Pro High Sierra 10.13.6](https://www.tonymacx86.com/threads/guide-xiaomi-mi-notebook-pro-high-sierra-10-13-6.242724)
 
@@ -20,7 +20,7 @@
 ## Step 2 - Format U-disk with the macOS image
 
 - Download and install `etcher` from https://www.balena.io/etcher/
-- Select the image you downloaded in [Step 1](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki/Installation#step-1---download-macos-image)
+- Select the image you downloaded in [Step 1](#step-1---download-macos-image)
 - Insert your U-disk and click `Flash`
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_2.JPG" alt="Flash Image">&nbsp;
 - Wait until finish
@@ -40,7 +40,7 @@
   - If the total size of EFI/ESP and MSR partition is still smaller than 200MB, you need to create a new EFI partition with >200MB size.
 - Download and install `DiskGenius` from https://www.diskgenius.com
 - Then, backup BOOT and CLOVER folder from your EFI/ESP partition to other places
-- Delete BOOT and CLOVER folders and copy these two folders from the EFI release you downloaded in [Step 3](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki/Installation#step-3---download-xiaomi-pro-efi)
+- Delete BOOT and CLOVER folders and copy these two folders from the EFI release you downloaded in [Step 3](#step-3---download-xiaomi-pro-efi)
   - If there's no CLOVER folder, that's OK; Ignore the capitalization of BOOT folder, lowercase is OK
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_5.jpg" alt="Copy EFI">&nbsp;
 
@@ -53,7 +53,7 @@
 - Remember the new letter given to the EFI/ESP partition
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_7.jpg" alt="EFI Letter">&nbsp;
 - Go to `UEFI` bar, click `Edit boot entries`, click `Add` and open `EFI/CLOVER/CLOVERX64.efi` in the new file browser, click `Up` to move the new entry to the top, and close the window
-  - If there's no reaction after adding the now entry, please reopen the software.
+  - If there's no reaction after adding the new entry, please reopen the software.
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_8.jpg" alt="Add Clover Entry">&nbsp;
 - Go back to `Physical disk` bar, click `Parts Manager`, select ESP partition, and click `Remove Drive Letter`
   - If `Remove Drive Letter` can not be clicked, reopen the software and redo this
@@ -72,7 +72,7 @@
 ## Step 7 - Install macOS
 
 - Boot your device, and use arrow key to choose `Boot macOS Install from Install macOS ~`
-  - If you can not see something like the following picture, please redo [Step 5](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki/Installation#step-5---adjust-boot-entry)
+  - If you can not see something like the following picture, please redo [Step 5](#step-5---adjust-boot-entry)
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_11.jpg" alt="Choose macOS Install">&nbsp;
 - Wait until a `macOS Utilities` window shows up. Double click `Disk Utility`.
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_12.jpg" alt="Open Disk Utility">&nbsp;
@@ -82,10 +82,10 @@
   - Select your target SSD and click `Erase`. Format should be `APFS`.
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_14.jpg" alt="Format SSD to APFS">&nbsp;
 - If you are installing macOS on a partition, select the target partition and click `Erase`. Format should be `APFS`.
-  - If an error message `MediaKit reports not enough space on device for requested operation` appears, please redo [Step 4](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki/Installation#step-4---modify-ssds-efi-partition)
-- Close this windows by clicking red button at top left, and double click `Install macOS`
+  - If an error message `MediaKit reports not enough space on device for requested operation` appears, please redo [Step 4](#step-4---modify-ssds-efi-partition)
+- Close this windows by clicking the red button at the top left, and double click `Install macOS`
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_15.jpg" alt="Install macOS">&nbsp;
-- Wait until finish, device will reboot several times
+- Wait until finish, the device will reboot several times
 
 
 ## Step 8 - Fix Time
