@@ -20,7 +20,7 @@
 ## Step 2 - Format U-disk with the macOS image
 
 - Download and install `etcher` from https://www.balena.io/etcher/
-- Select the image you downloaded in Step 1
+- Select the image you downloaded in [Step 1](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/wiki/Installation#step-1---download-macos-image)
 - Insert your U-disk and click `Flash`
 <img src="https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/img/Installation_2.JPG" alt="Flash Image">&nbsp;
 - Wait until finish
