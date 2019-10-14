@@ -58,6 +58,7 @@
   - [VirtualSMC](https://github.com/acidanthera/VirtualSMC)
   - [VoodooPS2](https://github.com/acidanthera/VoodooPS2)
   - [WhateverGreen](https://github.com/acidanthera/WhateverGreen)
+  - [BrcmPatchRAM](https://github.com/acidanthera/BrcmPatchRAM) (Optional)
 - [alexandred](https://github.com/alexandred)
   - [VoodooI2C](https://github.com/alexandred/VoodooI2C)
 - [RehabMan](https://github.com/RehabMan)
@@ -65,7 +66,6 @@
   - [OS-X-Null-Ethernet](https://github.com/RehabMan/OS-X-Null-Ethernet)
   - [SATA-unsupported](https://github.com/RehabMan/hack-tools/tree/master/kexts/SATA-unsupported.kext)
   - [OS-X-USB-Inject-All](https://github.com/RehabMan/OS-X-USB-Inject-All)
-  - (Optional)[OS-X-BrcmPatchRAM](https://github.com/RehabMan/OS-X-BrcmPatchRAM)
 
 
 ## UEFI Drivers Used
