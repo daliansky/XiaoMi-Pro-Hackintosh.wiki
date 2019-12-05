@@ -21,4 +21,4 @@ As we know, the Bluetooth would be invalid after a long sleep or hard restart. B
   - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-FingerBT.aml)
 
 - ### Use VM to upload Bluetooth firmware
-  - Read [black.dragon74](https://osxlatitude.com/profile/86692-blackdragon74)'s [instruction](https://osxlatitude.com/forums/topic/10127-updated-nov-2017-fix-btfirmwareuploader-in-macos-high-sierra)
+  - Read [#262](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/262)
