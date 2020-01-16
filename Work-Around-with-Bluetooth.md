@@ -1,5 +1,7 @@
 ## Introduction
-As we know, the Bluetooth would be invalid after a long sleep or hard restart. Because there're no driver for Intel Bluetooth in macOS, the Bluetooth hardware is not able to receive firmware from Hack. As a result, you need to warm restart from Windows to get Bluetooth run. There're three ways to get a better BT experience:
+~~As we know, the Bluetooth would be invalid after a long sleep or hard restart. Because there're no driver for Intel Bluetooth in macOS, the Bluetooth hardware is not able to receive firmware from Hack. As a result, you need to warm restart from Windows to get Bluetooth run. There're three ways to get a better BT experience:~~
+
+Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmware](https://github.com/zxystd/IntelBluetoothFirmware), which let the native Intel Bluetooth work. These are legacy solutions when the native Intel Bluetooth could not work: 
 
 - ### Insert a USB Bluetooth / Disable the original one
   - Buy and insert a supported BT dongle model from [BrcmPatchRAM README](https://github.com/acidanthera/BrcmPatchRAM/tree/master/README.md)
