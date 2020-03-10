@@ -31,6 +31,11 @@ A: It is not recommended to enable `FileVault`. You can press Fn + F3 in the Clo
 
 A: If you have black screen for five minutes and get no response from the device, please force restart your laptop(Long press power button) and choose `Boot macOS Install from ~` entry.
 
+## Camera
+<b>Q: My system can't find the camera device</b>
+
+A: Run `sudo kextcache -i /` in `Terminal.app` and then restart.
+
 ## HDMI
 <b>Q: Internal screen turns to black when plugging in an external monitor</b>
 
