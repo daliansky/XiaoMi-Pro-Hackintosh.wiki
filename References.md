@@ -64,6 +64,7 @@
   - [VoodooI2C](https://github.com/alexandred/VoodooI2C)
 - [RehabMan](https://github.com/RehabMan)
   - [EAPD-Codec-Commander](https://github.com/RehabMan/EAPD-Codec-Commander)
+  - [EFICheckDisabler](https://github.com/RehabMan/hack-tools/tree/master/kexts/EFICheckDisabler.kext)
   - [OS-X-Null-Ethernet](https://github.com/RehabMan/OS-X-Null-Ethernet)
   - [SATA-unsupported](https://github.com/RehabMan/hack-tools/tree/master/kexts/SATA-unsupported.kext)
   - [OS-X-USB-Inject-All](https://github.com/RehabMan/OS-X-USB-Inject-All)
