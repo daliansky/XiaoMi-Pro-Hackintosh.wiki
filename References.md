@@ -55,6 +55,7 @@
   - [AppleALC](https://github.com/acidanthera/AppleALC)
   - [HibernationFixup](https://github.com/acidanthera/HibernationFixup)
   - [Lilu](https://github.com/acidanthera/Lilu)
+  - [NVMeFix](https://github.com/acidanthera/NVMeFix)
   - [VirtualSMC](https://github.com/acidanthera/VirtualSMC)
   - [VoodooPS2](https://github.com/acidanthera/VoodooPS2)
   - [WhateverGreen](https://github.com/acidanthera/WhateverGreen)
@@ -74,7 +75,7 @@
 
 - [Acidanthera](https://github.com/acidanthera)
   - [AppleSupportPkg](https://github.com/acidanthera/AppleSupportPkg)
-  - [AptioFixPkg](https://github.com/acidanthera/AptioFixPkg)
+  - [OcBinaryData](https://github.com/acidanthera/OcBinaryData)
 
 
 ## Guides I Used to Get Started
