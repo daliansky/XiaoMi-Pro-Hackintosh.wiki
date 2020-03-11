@@ -5,22 +5,170 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 
 - ### Insert a USB Bluetooth / Disable the original one
   - Buy and insert a supported BT dongle model from [BrcmPatchRAM README](https://github.com/acidanthera/BrcmPatchRAM/tree/master/README.md)
-  - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml)
-    - This step is for disabling the internal Bluetooth
-  - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext`(/L/E) or `BrcmFirmwareData.kext`(/CLOVER/kexts/Other)
-  - Rebuild kextcache and restart 
+  
+  - For Clover users:
+    - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml)
+      - This step is for disabling the internal Bluetooth
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext`(/L/E) or `BrcmFirmwareData.kext`(/CLOVER/kexts/Other)
+    - Rebuild kextcache and restart
+
+  - For OC users:
+    - Replace `/OC/ACPI/SSDT-USB.aml` with [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml)
+    - Open `/OC/config.plist`, find the following code:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Native Bluetooth)</string>
+	<key>Enabled</key>
+	<true/>
+	<key>Path</key>
+	<string>SSDT-USB.aml</string>
+</dict>
+```
+Replace with:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Native Bluetooth)</string>
+	<key>Enabled</key>
+	<false/>
+	<key>Path</key>
+	<string>SSDT-USB.aml</string>
+</dict>
+```
+And then find the following code:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Disable native Bluetooth)</string>
+	<key>Enabled</key>
+	<false/>
+	<key>Path</key>
+	<string>SSDT-USB-USBBT.aml</string>
+</dict>
+```
+Replace with:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Disable native Bluetooth)</string>
+	<key>Enabled</key>
+	<true/>
+	<key>Path</key>
+	<string>SSDT-USB-USBBT.aml</string>
+</dict>
+```
+
 
 - ### Solder D+ and D- wires to the WLAN_LTE slot
   - Buy and insert a supported internal wireless card(e.g. BCM943602CS) in M.2 slot
   - Carefully solder D+ and D- wires to the WLAN_LTE slot as [#7](https://github.com/stevezhengshiqi/XiaoMi-Pro/issues/7)
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
-  - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-WLAN_LTEBT.aml)
+ 
+  - For Clover users:
+    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-WLAN_LTEBT.aml)
+
+  - For OC users:
+    - Open `/OC/config.plist`, find the following code:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Native Bluetooth)</string>
+	<key>Enabled</key>
+	<true/>
+	<key>Path</key>
+	<string>SSDT-USB.aml</string>
+</dict>
+```
+Replace with:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Native Bluetooth)</string>
+	<key>Enabled</key>
+	<false/>
+	<key>Path</key>
+	<string>SSDT-USB.aml</string>
+</dict>
+```
+And then find the following code:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Soldered Bluetooth)</string>
+	<key>Enabled</key>
+	<false/>
+	<key>Path</key>
+	<string>SSDT-USB-SolderBT.aml</string>
+</dict>
+```
+Replace with:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Soldered Bluetooth)</string>
+	<key>Enabled</key>
+	<true/>
+	<key>Path</key>
+	<string>SSDT-USB-SolderBT.aml</string>
+</dict>
+```
+
 
 - ### Solder D+ and D- wires to the fingerprint slot
   - Buy and insert a supported internal wireless card(e.g. BCM943602CS) in M.2 slot
   - Carefully solder D+ and D- wires to the fingerprint slot as [#246](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/246)
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
-  - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-FingerBT.aml)
+
+  - For Clover users:
+    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-FingerBT.aml)
+  
+  - For OC users:
+    - Open `/OC/config.plist`, find the following code:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Native Bluetooth)</string>
+	<key>Enabled</key>
+	<true/>
+	<key>Path</key>
+	<string>SSDT-USB.aml</string>
+</dict>
+```
+Replace with:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Native Bluetooth)</string>
+	<key>Enabled</key>
+	<false/>
+	<key>Path</key>
+	<string>SSDT-USB.aml</string>
+</dict>
+```
+And then find the following code (If you can't find it, please add manually):
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Fingerprint Bluetooth)</string>
+	<key>Enabled</key>
+	<false/>
+	<key>Path</key>
+	<string>SSDT-USB-FingerBT.aml</string>
+</dict>
+```
+Replace with:
+```
+<dict>
+	<key>Comment</key>
+	<string>USB power injection and customization(Fingerprint Bluetooth)</string>
+	<key>Enabled</key>
+	<true/>
+	<key>Path</key>
+	<string>SSDT-USB-FingerBT.aml</string>
+</dict>
+```
+
 
 - ### Use VM to upload Bluetooth firmware
   - Read [#262](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/262)
