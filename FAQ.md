@@ -15,19 +15,19 @@ A: If headphones or microphones are not working, please use [ALCPlugFix](https:/
 A: Native Intel Bluetooth is [not working well](https://github.com/daliansky/XiaoMi-Pro/issues/50) in macOS. You can disable it, use a USB BT dongle, or solder D+ and D- wires to the WLAN_LTE slot. See [[Work Around with Bluetooth]].
 
 ## Boot
-<b>Q: Device is locked by `Find My Mac`</b>
+<b>Q: [Clover] Device is locked by `Find My Mac`</b>
 
 A: Press `Fn+F11` when you are in Clover boot page. Then Clover will refresh `nvram.plist`, and lock message should be removed.
 
-<b>Q: Fail to boot in Windows/Linux by using Clover, but able to boot by pressing F12 and select OS</b>
+<b>Q: [Clover] Fail to boot in Windows/Linux by using Clover, but able to boot by pressing F12 and select OS</b>
 
 A: Many people met this problem by using the new version of `AptioMemoryFix.efi`. A workaround is to replace `/CLOVER/drivers/UEFI/AptioMemoryFix.efi` with an [older version](https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/AptioMemoryFix.efi).
 
-<b>Q: `FileVault` encrypted the macOS partition and the partition does not show up</b>
+<b>Q: [Clover] `FileVault` encrypted the macOS partition and the partition does not show up</b>
 
 A: It is not recommended to enable `FileVault`. You can press Fn + F3 in the Clover boot page and choose the icon with `FileVault`. Then you can boot in the system and disable `FileVault`.
 
-<b>Q: The screen turns to black and has no response during the updating process</b>
+<b>Q: [Clover] The screen turns to black and has no response during the updating process</b>
 
 A: If you have black screen for five minutes and get no response from the device, please force restart your laptop(Long press power button) and choose `Boot macOS Install from ~` entry.
 
