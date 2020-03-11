@@ -69,6 +69,7 @@ Replace with:
     - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-WLAN_LTEBT.aml)
 
   - For OC users:
+    - Replace `/OC/ACPI/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-WLAN_LTEBT.aml)
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
@@ -124,6 +125,7 @@ Replace with:
     - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-FingerBT.aml)
   
   - For OC users:
+    - Replace `/OC/ACPI/SSDT-USB.aml` with [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-FingerBT.aml)
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
