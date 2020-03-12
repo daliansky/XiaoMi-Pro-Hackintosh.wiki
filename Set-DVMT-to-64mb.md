@@ -10,7 +10,9 @@ However, I found that 32mb DVMT seems don't support 4K display even with `-cdfon
 <b>ATTENTION: HDMI ports use HDMI 1.4 protocol, which means only support 4K 30Hz HDMI.</b>
 
 After that, you need to remove framebuffer patch:
-- Open `/EFI/CLOVER/config.plist`, delete the following code and restart:
+
+- <b>For both Clover and OC users:</b>
+- Open `/EFI/CLOVER (or OC)/config.plist`, delete the following code and restart:
 ```
     <key>framebuffer-fbmem</key>
     <data>AACQAA==</data>
