@@ -20,7 +20,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 
   - <b>For OC users:</b>
     - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext`to `/OC/Kexts/`
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext` to `/OC/Kexts/`
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
