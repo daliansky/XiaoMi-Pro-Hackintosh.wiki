@@ -225,22 +225,22 @@ And then find the following code:
 ```
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(Soldered Bluetooth)</string>
+	<string>USB power injection and customization(WLAN_LTE Bluetooth)</string>
 	<key>Enabled</key>
 	<false/>
 	<key>Path</key>
-	<string>SSDT-USB-SolderBT.aml</string>
+	<string>SSDT-USB-WLAN_LTEBT.aml</string>
 </dict>
 ```
 Replace with:
 ```
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(Soldered Bluetooth)</string>
+	<string>USB power injection and customization(WLAN_LTE Bluetooth)</string>
 	<key>Enabled</key>
 	<true/>
 	<key>Path</key>
-	<string>SSDT-USB-SolderBT.aml</string>
+	<string>SSDT-USB-WLAN_LTEBT.aml</string>
 </dict>
 ```
 Don't forget to disable Intel Bluetooth kexts, find the following code:
