@@ -20,7 +20,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 
   - <b>For OC users:</b>
     - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext` to `/OC/Kexts/`
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext` to `/OC/Kexts/` <b>(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)</b>
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
@@ -135,7 +135,7 @@ Change to:
 	<string>Contents/Info.plist</string>
 </dict>
 ```
-Also, add these code into `Kernel - Add` section:
+Also, add these code into `Kernel - Add` section: <b>(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)</b>
 ```
 <dict>
 	<key>BundlePath</key>
