@@ -20,7 +20,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 
   - <b>For OC users:</b>
     - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext` to `/OC/Kexts/` <b>(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)</b>
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext`, `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` <b>(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)</b>
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
@@ -139,38 +139,6 @@ Also, add these code into `Kernel - Add` section: <b>(Don't need to do this step
 ```
 <dict>
 	<key>BundlePath</key>
-	<string>BrcmPatchRAM3.kext</string>
-	<key>Comment</key>
-	<string></string>
-	<key>Enabled</key>
-	<true/>
-	<key>ExecutablePath</key>
-	<string>Contents/MacOS/BrcmPatchRAM3</string>
-	<key>MaxKernel</key>
-	<string></string>
-	<key>MinKernel</key>
-	<string></string>
-	<key>PlistPath</key>
-	<string>Contents/Info.plist</string>
-</dict>
-<dict>
-	<key>BundlePath</key>
-	<string>BrcmFirmwareRepo.kext</string>
-	<key>Comment</key>
-	<string></string>
-	<key>Enabled</key>
-	<true/>
-	<key>ExecutablePath</key>
-	<string>Contents/MacOS/BrcmFirmwareRepo</string>
-	<key>MaxKernel</key>
-	<string></string>
-	<key>MinKernel</key>
-	<string></string>
-	<key>PlistPath</key>
-	<string>Contents/Info.plist</string>
-</dict>
-<dict>
-	<key>BundlePath</key>
 	<string>BrcmBluetoothInjector.kext</string>
 	<key>Comment</key>
 	<string></string>
@@ -178,6 +146,38 @@ Also, add these code into `Kernel - Add` section: <b>(Don't need to do this step
 	<true/>
 	<key>ExecutablePath</key>
 	<string></string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string></string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
+<dict>
+	<key>BundlePath</key>
+	<string>BrcmFirmwareData.kext</string>
+	<key>Comment</key>
+	<string></string>
+	<key>Enabled</key>
+	<true/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/BrcmFirmwareData</string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string></string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
+<dict>
+	<key>BundlePath</key>
+	<string>BrcmPatchRAM3.kext</string>
+	<key>Comment</key>
+	<string></string>
+	<key>Enabled</key>
+	<true/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/BrcmPatchRAM3</string>
 	<key>MaxKernel</key>
 	<string></string>
 	<key>MinKernel</key>
