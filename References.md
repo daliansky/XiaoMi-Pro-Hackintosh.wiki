@@ -67,7 +67,9 @@
   - [EFICheckDisabler](https://github.com/RehabMan/hack-tools/tree/master/kexts/EFICheckDisabler.kext)
   - [OS-X-Null-Ethernet](https://github.com/RehabMan/OS-X-Null-Ethernet)
   - [SATA-unsupported](https://github.com/RehabMan/hack-tools/tree/master/kexts/SATA-unsupported.kext)
-  - [OS-X-USB-Inject-All](https://github.com/RehabMan/OS-X-USB-Inject-All)
+  - ~~[OS-X-USB-Inject-All](https://github.com/RehabMan/OS-X-USB-Inject-All)~~
+- [Sniki](https://github.com/Sniki)
+  - [OS-X-USB-Inject-All](https://github.com/Sniki/OS-X-USB-Inject-All)
 - [zxystd](https://github.com/zxystd)
   - [IntelBluetoothFirmware](https://github.com/zxystd/IntelBluetoothFirmware)
 
