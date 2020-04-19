@@ -14,7 +14,7 @@
 
 [[Set DVMT to 64mb]]
 
-[[设置64mb帧缓存]]
+[[设置64mb动态显存]]
 
 [[Unlock 0xE2 MSR]]
 
