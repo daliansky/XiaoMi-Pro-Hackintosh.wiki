@@ -46,10 +46,6 @@ A: To be honest, I have no idea why this happens, maybe related to framebuffer p
 
 A: You need to rebuild the kext cache after every system update. Use `Kext Utility.app` or type `sudo kextcache -i /` in `Terminal.app`. Then restart. If this still doesn't work, try to press F9 or warm reboot from Windows.
 
-<b>Q: Lag when type</b>
-
-A: The latest keyboard driver can temporally disable the trackpad during typing. If you are not happy with the lag, please replace `/CLOVER/kexts/Other/VoodooPS2Controller.kext` with the [older version of VoodooPS2Controller.kext](https://github.com/daliansky/XiaoMi-Pro/tree/master/wiki/VoodooPS2Controller.kext).
-
 ## Keyboard
 <b>Q: Caps Lock is not working</b>
 
