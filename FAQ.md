@@ -15,9 +15,14 @@ A: If headphones or microphones are not working, please use [ALCPlugFix](https:/
 A: Native Intel Bluetooth is [not working well](https://github.com/daliansky/XiaoMi-Pro/issues/50) in macOS. You can disable it, use a USB BT dongle, or solder D+ and D- wires to the WLAN_LTE slot. See [[Work Around with Bluetooth]].
 
 ## Boot
-<b>Q: [Clover] Device is locked by `Find My Mac`</b>
+<b>Q: The screen turns to black and has no response during the updating process</b>
 
-A: Press `Fn+F11` when you are in Clover boot page. Then Clover will refresh `nvram.plist`, and lock message should be removed.
+A: If you have black screen for five minutes and get no response from the device, please force restart your laptop(Long press power button) and choose `Boot macOS Install from ~` entry.
+
+<b>Q: Device is locked by `Find My Mac`</b>
+
+A: For Clover users, press `Fn+F11` when you are in Clover boot page. Then Clover will refresh `nvram.plist`, and lock message should be removed.  
+For OC users, press `Esc` to enter the boot menu during startup. Then, press `Space` key and choose `Clean NVRAM`.
 
 <b>Q: [Clover] Fail to boot in Windows/Linux by using Clover, but able to boot by pressing F12 and select OS</b>
 
@@ -27,9 +32,11 @@ A: Many people met this problem by using the new version of `AptioMemoryFix.efi`
 
 A: It is not recommended to enable `FileVault`. You can press Fn + F3 in the Clover boot page and choose the icon with `FileVault`. Then you can boot in the system and disable `FileVault`.
 
-<b>Q: [Clover] The screen turns to black and has no response during the updating process</b>
+<b>Q: [OC] How to skip the boot menu and automatically boot into the system?</b>
 
-A: If you have black screen for five minutes and get no response from the device, please force restart your laptop(Long press power button) and choose `Boot macOS Install from ~` entry.
+A: First, in macOS, open `SysPref - Startup Disk`. Choose the target system.  
+Then, open `/EFI/OC/config.plist`, and turn off `ShowPicker`.  
+When you want to switch OS, press `Esc` during startup to call the boot menu.
 
 ## Camera
 <b>Q: My system can't find the camera device</b>
