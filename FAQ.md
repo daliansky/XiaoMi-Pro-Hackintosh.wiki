@@ -60,9 +60,9 @@ A: Starts from [VoodooI2C v2.4.1](https://github.com/alexandred/VoodooI2C/releas
 ## Keyboard
 <b>Q: Caps Lock is not working</b>
 
-  - Add `Pinyin - Simplified` in `SysPref- Keyboard - Input Sources`
-  - Uncheck `Use the Caps Lock key to switch to and from ABC`
-  - Delete `Pinyin - Simplified` and done
+A: Add `Pinyin - Simplified` in `SysPref- Keyboard - Input Sources`.  
+Then, uncheck `Use the Caps Lock key to switch to and from ABC`.  
+Finally, delete `Pinyin - Simplified` and done.
 
 ## Wi-Fi
 <b>Q: Wi-Fi is not working</b>
