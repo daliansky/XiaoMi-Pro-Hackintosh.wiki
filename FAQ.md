@@ -2,7 +2,8 @@
 <b>Q: KP occurs on PM981</b>
 
 A: Currently there's [no solution for PM981 on macOS 10.13.3+](https://www.tonymacx86.com/threads/how-to-fix-pm981-in-10-13-3-17d47.245063). You could install macOS on another hard disk.
-- `PM981` SSD's serial number starts with `MZVLB`, and `PM961` SSD's serial number starts with `MZVLW`.
+
+NOTE: `PM981` SSD's model number starts with `MZVLB`, and `PM961` SSD's model number starts with `MZVLW`.
 
 ## Audio
 <b>Q: Headphones or microphones are not working</b>
