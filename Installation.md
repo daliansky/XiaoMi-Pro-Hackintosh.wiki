@@ -100,11 +100,11 @@
 
 ### Useful Commands
 
+Show hidden files  
 `defaults write com.apple.finder AppleShowAllFiles -bool true`
-- Show hidden files
 
+Allow software from any sources  
 `sudo spctl --master-disable`
-- Allow software from any sources
 
+Enable font smoothing on macOS 10.14+  
 `defaults write -g CGFontRenderingFontSmoothingDisabled -bool NO`
-- Enable font smoothing on macOS 10.14+
