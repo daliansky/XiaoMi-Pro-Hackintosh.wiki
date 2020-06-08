@@ -27,7 +27,7 @@ For OC users, press `Esc` to enter the boot menu during startup. Then, press `Sp
 
 <b>Q: [Clover] Fail to boot in Windows/Linux by using Clover, but able to boot by pressing F12 and select OS</b>
 
-A: Many people met this problem by using the new version of `AptioMemoryFix.efi`. A workaround is to replace `/CLOVER/drivers/UEFI/AptioMemoryFix.efi` with an [older version](https://github.com/daliansky/XiaoMi-Pro/raw/master/wiki/AptioMemoryFix.efi).
+A: Many people met this problem by using the new version of `AptioMemoryFix.efi`. A workaround is to replace `/CLOVER/drivers/UEFI/AptioMemoryFix.efi` with an [older version](https://github.com/daliansky/XiaoMi-Pro/raw/master/Docs/Drivers/AptioMemoryFix.efi).
 
 <b>Q: [Clover] `FileVault` encrypted the macOS partition and the partition does not show up</b>
 
