@@ -12,14 +12,14 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
   - Buy and insert a supported BT dongle model from [BrcmPatchRAM README](https://github.com/acidanthera/BrcmPatchRAM/tree/master/README.md)
   
   - <b>For Clover users:</b>
-    - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml)
+    - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-USBBT.aml)
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
       - These steps are for disabling the internal Bluetooth
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareRepo.kext`(/L/E) or `BrcmFirmwareData.kext`(/CLOVER/kexts/Other)
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareData.kext to `/CLOVER/kexts/Other`
     - Rebuild kextcache and restart
 
   - <b>For OC users:</b>
-    - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
+    - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
     - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext`, `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` <b>(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)</b>
     - Open `/OC/config.plist`, find the following code:
 ```
@@ -194,11 +194,11 @@ Also, add these code into `Kernel - Add` section: <b>(Don't need to do this step
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
  
   - <b>For Clover users:</b>
-    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-WLAN_LTEBT.aml)
+    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-WLAN_LTEBT.aml)
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
 
   - <b>For OC users:</b>
-    - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
+    - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
@@ -321,11 +321,11 @@ Change to:
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
 
   - <b>For Clover users:</b>
-    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-FingerBT.aml)
+    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-FingerBT.aml)
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
   
   - <b>For OC users:</b>
-    - Add [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/wiki/SSDT-USB-FingerBT.aml) to `/OC/ACPI/`
+    - Add [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-FingerBT.aml) to `/OC/ACPI/`
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
