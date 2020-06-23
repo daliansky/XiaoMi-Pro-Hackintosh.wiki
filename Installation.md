@@ -2,7 +2,7 @@
 
 - This is a Windows instruction
 - This instruction includes a bunch of software, and I am not sure whether they are safe or not
-- <b>Make sure your SSD is not PM981.</b> You have to install macOS on a hard disk other than PM981.
+- **Make sure your SSD is not PM981.** You have to install macOS on a hard disk other than PM981.
   - `PM981` SSD's model number starts with `MZVLB`, and `PM961` SSD's model number begins with `MZVLW`.
 
 - Please refer to the detailed installation tutorial [Xiaomi Mi Notebook Pro High Sierra 10.13.6](https://www.tonymacx86.com/threads/guide-xiaomi-mi-notebook-pro-high-sierra-10-13-6.242724)
