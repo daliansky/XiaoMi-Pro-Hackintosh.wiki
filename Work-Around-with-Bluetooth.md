@@ -3,10 +3,11 @@
 
 Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmware](https://github.com/zxystd/IntelBluetoothFirmware), which let the native Intel Bluetooth work. However, the current Intel BT driver may cause sleep problems and does not support some Bluetooth devices. Here are some suggestions for better BT experience: 
 
-- <b>[Insert a USB Bluetooth / Disable the original one](#insert-a-usb-bluetooth--disable-the-original-one-1)</b>
-- <b>[Solder D+ and D- wires to the WLAN_LTE slot](#solder-d-and-d--wires-to-the-wlan_lte-slot)</b>
-- <b>[Solder D+ and D- wires to the fingerprint slot](#solder-d-and-d--wires-to-the-fingerprint-slot)</b>
-- <b>[Use VM to upload Bluetooth firmware](#use-vm-to-upload-bluetooth-firmware)</b>
+- **[Insert a USB Bluetooth / Disable the original one](#insert-a-usb-bluetooth--disable-the-original-one-1)**
+- **[Solder D+ and D- wires to the WLAN_LTE slot](#solder-d-and-d--wires-to-the-wlan_lte-slot)**
+- **[Solder D+ and D- wires to the fingerprint slot](#solder-d-and-d--wires-to-the-fingerprint-slot)**
+- **[Use VM to upload Bluetooth firmware](#use-vm-to-upload-bluetooth-firmware)**
+---
 
 ### Insert a USB Bluetooth / Disable the original one
   - Buy and insert a supported BT dongle model from [BrcmPatchRAM README](https://github.com/acidanthera/BrcmPatchRAM/tree/master/README.md)
@@ -186,6 +187,7 @@ Also, add these code into `Kernel - Add` section: <b>(Don't need to do this step
 	<string>Contents/Info.plist</string>
 </dict>
 ```
+---
 
 
 ### Solder D+ and D- wires to the WLAN_LTE slot
@@ -313,6 +315,7 @@ Change to:
 	<string>Contents/Info.plist</string>
 </dict>
 ```
+---
 
 
 ### Solder D+ and D- wires to the fingerprint slot
@@ -440,6 +443,7 @@ Change to:
 	<string>Contents/Info.plist</string>
 </dict>
 ```
+---
 
 
 ### Use VM to upload Bluetooth firmware
