@@ -25,13 +25,13 @@ A: If you have black screen for five minutes and get no response from the device
 A: For Clover users, press `Fn+F11` when you are in Clover boot page. Then Clover will refresh `nvram.plist`, and lock message should be removed.  
 For OC users, press `Esc` to enter the boot menu during startup. Then, press `Space` key and choose `Clean NVRAM`.
 
-<b>Q: [Clover] Fail to boot in Windows/Linux by using Clover, but able to boot by pressing F12 and select OS</b>
+<b>Q: [Clover] Fail to boot in Windows/Linux by using Clover, but able to boot by pressing `F12` and select OS</b>
 
 A: Many people met this problem by using the new version of `AptioMemoryFix.efi`. A workaround is to replace `/CLOVER/drivers/UEFI/AptioMemoryFix.efi` with an [older version](https://github.com/daliansky/XiaoMi-Pro/raw/master/Docs/Drivers/AptioMemoryFix.efi).
 
 <b>Q: [Clover] `FileVault` encrypted the macOS partition and the partition does not show up</b>
 
-A: It is not recommended to enable `FileVault`. You can press Fn + F3 in the Clover boot page and choose the icon with `FileVault`. Then you can boot in the system and disable `FileVault`.
+A: It is not recommended to enable `FileVault`. You can press `Fn+F3` in the Clover boot page and choose the icon with `FileVault`. Then you can boot in the system and disable `FileVault`.
 
 <b>Q: [OC] How to skip the boot menu and automatically boot into the system?</b>
 
