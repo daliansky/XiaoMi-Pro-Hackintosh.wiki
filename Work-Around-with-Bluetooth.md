@@ -12,16 +12,16 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 ### Insert a USB Bluetooth / Disable the original one
   - Buy and insert a supported BT dongle model from [BrcmPatchRAM README](https://github.com/acidanthera/BrcmPatchRAM/tree/master/README.md)
   
-  - <b>For Clover users:</b>
+  - **For Clover users:**
     - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-USBBT.aml)
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
       - These steps are for disabling the internal Bluetooth
     - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareData.kext` to `/CLOVER/kexts/Other/`
     - Rebuild kextcache and restart
 
-  - <b>For OC users:</b>
+  - **For OC users:**
     - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext`, `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` <b>(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)</b>
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext`, `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
     - Open `/OC/config.plist`, find the following code:
 ```
 <dict>
@@ -136,7 +136,7 @@ Change to:
 	<string>Contents/Info.plist</string>
 </dict>
 ```
-Also, add these code into `Kernel - Add` section: <b>(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)</b>
+Also, add these code into `Kernel - Add` section: **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
 ```
 <dict>
 	<key>BundlePath</key>
@@ -195,11 +195,11 @@ Also, add these code into `Kernel - Add` section: <b>(Don't need to do this step
   - Carefully solder D+ and D- wires to the WLAN_LTE slot as [#7](https://github.com/stevezhengshiqi/XiaoMi-Pro/issues/7)
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
  
-  - <b>For Clover users:</b>
+  - **For Clover users:**
     - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-WLAN_LTEBT.aml)
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
 
-  - <b>For OC users:</b>
+  - **For OC users:**
     - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
     - Open `/OC/config.plist`, find the following code:
 ```
@@ -323,11 +323,11 @@ Change to:
   - Carefully solder D+ and D- wires to the fingerprint slot as [#246](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/246)
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
 
-  - <b>For Clover users:</b>
+  - **For Clover users:**
     - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-FingerBT.aml)
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
   
-  - <b>For OC users:</b>
+  - **For OC users:**
     - Add [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-FingerBT.aml) to `/OC/ACPI/`
     - Open `/OC/config.plist`, find the following code:
 ```
