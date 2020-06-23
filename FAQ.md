@@ -23,7 +23,7 @@ A: If you have black screen for five minutes and get no response from the device
 <b>Q: Device is locked by `Find My Mac`</b>
 
 A: For Clover users, press `Fn+F11` when you are in Clover boot page. Then Clover will refresh `nvram.plist`, and lock message should be removed.  
-For OC users, press `Esc` to enter the boot menu during startup. Then, press `Space` key and choose `Clean NVRAM`.
+For OC users, press `Esc` to enter the boot menu during startup. Then, press `Space` key and choose `Reset NVRAM`.
 
 <b>Q: [Clover] Fail to boot in Windows/Linux by using Clover, but able to boot by pressing `F12` and select OS</b>
 
@@ -52,7 +52,7 @@ A: To be honest, I have no idea why this happens, maybe related to framebuffer p
 ## Trackpad
 <b>Q: Trackpad is not working</b>
 
-A: You need to rebuild the kext cache after every system update. Use `Kext Utility.app` or type `sudo kextcache -i /` in `Terminal.app`. Then restart. If this still doesn't work, try to press F9 or warm reboot from Windows.
+A: You need to rebuild the kext cache after every system update. Use `Kext Utility.app` or type `sudo kextcache -i /` in `Terminal.app`. Then restart. If this still doesn't work, try to press `F9` or warm reboot from Windows.
 
 <b>Q: I can't click to drag files using the trackpad</b>
 
