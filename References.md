@@ -61,6 +61,8 @@
   - [VoodooPS2](https://github.com/acidanthera/VoodooPS2)
   - [WhateverGreen](https://github.com/acidanthera/WhateverGreen)
   - [BrcmPatchRAM](https://github.com/acidanthera/BrcmPatchRAM) (Optional)
+- [OpenIntelWireless](https://github.com/OpenIntelWireless)
+  - [IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware)
 - [RehabMan](https://github.com/RehabMan)
   - [EAPD-Codec-Commander](https://github.com/RehabMan/EAPD-Codec-Commander)
   - [EFICheckDisabler](https://github.com/RehabMan/hack-tools/tree/master/kexts/EFICheckDisabler.kext)
@@ -68,8 +70,6 @@
   - [SATA-unsupported](https://github.com/RehabMan/hack-tools/tree/master/kexts/SATA-unsupported.kext)
 - [VoodooI2C](https://github.com/VoodooI2C)
   - [VoodooI2C](https://github.com/VoodooI2C/VoodooI2C)
-- [zxystd](https://github.com/zxystd)
-  - [IntelBluetoothFirmware](https://github.com/zxystd/IntelBluetoothFirmware)
 
 
 ## UEFI Drivers Used
