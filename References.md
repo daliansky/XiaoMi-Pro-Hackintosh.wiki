@@ -78,8 +78,6 @@
   - [AppleSupportPkg](https://github.com/acidanthera/AppleSupportPkg)
   - ~~[AptioFixPkg](https://github.com/acidanthera/AptioFixPkg)~~
   - [OcBinaryData](https://github.com/acidanthera/OcBinaryData)
-- [ReddestDream](https://github.com/ReddestDream)
-  - [OcQuirks](https://github.com/ReddestDream/OcQuirks)
 
 
 ## Guides I Used to Get Started
