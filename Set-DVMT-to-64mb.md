@@ -20,22 +20,6 @@ After that, you need to remove framebuffer patch:
     <data>AAAwAQ==</data>
 ```
 
-- For **macOS10.15+** users, change `ig-platform-id` to `0x3E9B0009` can have better experience.
-- Find the following code in `config.plist`:
-```
-<key>AAPL,ig-platform-id</key>
-<data>AAAWWQ==</data>
-<key>device-id</key>
-<data>FlkAAA==</data>
-```
-- Change to:
-```
-<key>AAPL,ig-platform-id</key>
-<data>CQCbPg==</data>
-<key>device-id</key>
-<data>mz4AAA==</data>
-```
-
 ## Credits
 - [Rehabman](https://www.tonymacx86.com/members/rehabman.429483)
   - [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506)
