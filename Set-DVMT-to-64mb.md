@@ -19,7 +19,22 @@ After that, you need to remove framebuffer patch:
     <key>framebuffer-stolenmem</key>
     <data>AAAwAQ==</data>
 ```
-- Reopen the lid after connecting the external monitor.
+
+- For **macOS10.15+** users, change `ig-platform-id` to `0x3E9B0009` can have better experience.
+- Find the following code in `config.plist`:
+```
+<key>AAPL,ig-platform-id</key>
+<data>AAAWWQ==</data>
+<key>device-id</key>
+<data>FlkAAA==</data>
+```
+- Change to:
+```
+<key>AAPL,ig-platform-id</key>
+<data>CQCbPg==</data>
+<key>device-id</key>
+<data>mz4AAA==</data>
+```
 
 ## Credits
 - [Rehabman](https://www.tonymacx86.com/members/rehabman.429483)
