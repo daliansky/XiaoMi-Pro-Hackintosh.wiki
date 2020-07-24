@@ -7,6 +7,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 - **[Solder D+ and D- wires to the WLAN_LTE slot](#solder-d-and-d--wires-to-the-wlan_lte-slot)**
 - **[Solder D+ and D- wires to the fingerprint slot](#solder-d-and-d--wires-to-the-fingerprint-slot)**
 - **[Use VM to upload Bluetooth firmware](#use-vm-to-upload-bluetooth-firmware)**
+
 ---
 
 ### Insert a USB Bluetooth / Disable the original one
