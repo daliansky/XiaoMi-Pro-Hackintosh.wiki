@@ -3,7 +3,7 @@
 
 Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmware](https://github.com/zxystd/IntelBluetoothFirmware), which let the native Intel Bluetooth work. However, the current Intel BT driver may cause sleep problems and does not support some Bluetooth devices. Here are some suggestions for better BT experience: 
 
-- **[Insert a USB Bluetooth / Disable the original one](#insert-a-usb-bluetooth--disable-the-original-one-1)**
+- **[Insert a USB Bluetooth / Disable the original one](#insert-a-usb-bluetooth--disable-the-original-one)**
 - **[Solder D+ and D- wires to the WLAN_LTE slot](#solder-d-and-d--wires-to-the-wlan_lte-slot)**
 - **[Solder D+ and D- wires to the fingerprint slot](#solder-d-and-d--wires-to-the-fingerprint-slot)**
 - **[Use VM to upload Bluetooth firmware](#use-vm-to-upload-bluetooth-firmware)**
