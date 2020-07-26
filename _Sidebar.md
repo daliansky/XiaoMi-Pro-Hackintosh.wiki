@@ -12,6 +12,10 @@
 
 ## Advanced
 
+[[Drive Native Intel Wireless Card]]
+
+[[驱动内置英特尔无线网卡]]
+
 [[Set DVMT to 64mb]]
 
 [[设置64mb动态显存]]
