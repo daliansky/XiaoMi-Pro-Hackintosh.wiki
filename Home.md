@@ -15,11 +15,11 @@
 
 ## Advanced
 
+[[Drive Native Intel Wireless Card]]
+
 [[Set DVMT to 64mb]]
 
 [[Unlock 0xE2 MSR]]
-
-[[Drive Native Intel Wireless Card]]
 
 [[Work Around with Bluetooth]]
 
