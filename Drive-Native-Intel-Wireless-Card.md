@@ -1,5 +1,5 @@
 ## Beginning
-In this instruction, we will use [itlwm](https://github.com/OpenIntelWireless/itlwm) and [HeliPort](https://github.com/OpenIntelWireless/HeliPort) to drive our Intel Wireless Card.
+In this instruction, we will use [itlwm](https://github.com/OpenIntelWireless/itlwm) and [HeliPort](https://github.com/OpenIntelWireless/HeliPort) to drive our Intel Wireless Card.  
 At first, you can download the latest releases at the following links:
 - https://github.com/OpenIntelWireless/itlwm/releases
 - https://github.com/OpenIntelWireless/HeliPort/releases
@@ -7,7 +7,6 @@ At first, you can download the latest releases at the following links:
 
 ## How to Use
 - First, unzip all the packs you downloaded and copy `itlwm.kext` to `/EFI/CLOVER/kexts/Other/` or `/EFI/OC/Kexts/`.
-
 - If you are using OC, you need to change your `config.plist`. Open `/EFI/OC/config.plist` and find the following code:
 ```
 <dict>
@@ -30,7 +29,7 @@ Change to:
 ```
 - Reboot, and move `HeliPort.app` to your `Applications` folder.
 - Open `HeliPort.app` and done.
-  - You may need to allow software from any sources first.
+  - You need to allow software from any sources first.
   - Run `sudo spctl --master-disable` in `Terminal.app`.
 
 
