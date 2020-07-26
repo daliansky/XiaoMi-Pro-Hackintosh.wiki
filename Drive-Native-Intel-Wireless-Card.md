@@ -34,5 +34,10 @@ Change to:
   - Run `sudo spctl --master-disable` in `Terminal.app`.
 
 
+## Discussion
+- If you have questions about the driver, please discuss them on https://gitter.im/OpenIntelWireless/itlwm
+- If you want to report bugs, please use https://github.com/OpenIntelWireless/itlwm/issues
+
+
 ## Credits
 - Thanks to [OpenIntelWireless](https://github.com/OpenIntelWireless) for providing [HeliPort](https://github.com/OpenIntelWireless/HeliPort) and [itlwm](https://github.com/OpenIntelWireless/itlwm).
