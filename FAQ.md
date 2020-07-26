@@ -72,7 +72,7 @@ Finally, delete `Pinyin - Simplified` and done.
 ## Wi-Fi
 **Q: Wi-Fi is not working.**
 
-A: Intel Wireless Card could never work on macOS. Please use a USB WiFi dongle or insert a supported wireless card into M.2 slot. More information can be viewed in [Xiaomi Mi Notebook Pro High Sierra 10.13.6](https://www.tonymacx86.com/threads/guide-xiaomi-mi-notebook-pro-high-sierra-10-13-6.242724).
+A: Read [[Drive Native Intel Wireless Card]]. If you have a bad network experience, you can turn to use a USB WiFi dongle or insert a supported wireless card into M.2 slot. More information can be viewed in [Xiaomi Mi Notebook Pro High Sierra 10.13.6](https://www.tonymacx86.com/threads/guide-xiaomi-mi-notebook-pro-high-sierra-10-13-6.242724).
 
 **Q: Location Service/AirDrop/Handoff is not working.**
 
