@@ -19,6 +19,8 @@
 
 [[Unlock 0xE2 MSR]]
 
+[[Drive Native Intel Wireless Card]]
+
 [[Work Around with Bluetooth]]
 
 ## [[References]]
