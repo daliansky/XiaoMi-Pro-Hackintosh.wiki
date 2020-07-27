@@ -13,12 +13,12 @@ CFG Lock option is available on most APTIO V firmware, although it may be hidden
 After that, you should delete OC MSR 0xE2 patch.
 
 Open `/EFI/OC/config.plist`, find the following code:
-```
+```xml
 <key>AppleXcpmCfgLock</key>
 <true/>
 ```
 Change to:
-```
+```xml
 <key>AppleXcpmCfgLock</key>
 <false/>
 ```
