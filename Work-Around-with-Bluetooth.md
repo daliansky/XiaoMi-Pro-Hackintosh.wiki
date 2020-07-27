@@ -24,7 +24,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
     - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
     - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext`, `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
     - Open `/OC/config.plist`, find the following code:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Native Bluetooth)</string>
@@ -35,7 +35,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 </dict>
 ```
 Replace with:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Native Bluetooth)</string>
@@ -46,7 +46,7 @@ Replace with:
 </dict>
 ```
 And then find the following code:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Disable native Bluetooth)</string>
@@ -57,7 +57,7 @@ And then find the following code:
 </dict>
 ```
 Replace with:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Disable native Bluetooth)</string>
@@ -68,7 +68,7 @@ Replace with:
 </dict>
 ```
 Don't forget to disable Intel Bluetooth kexts, find the following code:
-```
+```xml
 <dict>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
@@ -103,7 +103,7 @@ Don't forget to disable Intel Bluetooth kexts, find the following code:
 </dict>
 ```
 Change to:
-```
+```xml
 <dict>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
@@ -138,7 +138,7 @@ Change to:
 </dict>
 ```
 Also, add these code into `Kernel - Add` section: **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
-```
+```xml
 <dict>
 	<key>BundlePath</key>
 	<string>BrcmBluetoothInjector.kext</string>
@@ -203,7 +203,7 @@ Also, add these code into `Kernel - Add` section: **(Don't need to do this step 
   - **For OC users:**
     - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
     - Open `/OC/config.plist`, find the following code:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Native Bluetooth)</string>
@@ -214,7 +214,7 @@ Also, add these code into `Kernel - Add` section: **(Don't need to do this step 
 </dict>
 ```
 Replace with:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Native Bluetooth)</string>
@@ -225,7 +225,7 @@ Replace with:
 </dict>
 ```
 And then find the following code:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(WLAN_LTE Bluetooth)</string>
@@ -236,7 +236,7 @@ And then find the following code:
 </dict>
 ```
 Replace with:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(WLAN_LTE Bluetooth)</string>
@@ -247,7 +247,7 @@ Replace with:
 </dict>
 ```
 Don't forget to disable Intel Bluetooth kexts, find the following code:
-```
+```xml
 <dict>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
@@ -282,7 +282,7 @@ Don't forget to disable Intel Bluetooth kexts, find the following code:
 </dict>
 ```
 Change to:
-```
+```xml
 <dict>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
@@ -331,7 +331,7 @@ Change to:
   - **For OC users:**
     - Add [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-FingerBT.aml) to `/OC/ACPI/`
     - Open `/OC/config.plist`, find the following code:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Native Bluetooth)</string>
@@ -342,7 +342,7 @@ Change to:
 </dict>
 ```
 Replace with:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Native Bluetooth)</string>
@@ -353,7 +353,7 @@ Replace with:
 </dict>
 ```
 And then find the following code (If you can't find it, please add manually):
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Fingerprint Bluetooth)</string>
@@ -364,7 +364,7 @@ And then find the following code (If you can't find it, please add manually):
 </dict>
 ```
 Replace with:
-```
+```xml
 <dict>
 	<key>Comment</key>
 	<string>USB power injection and customization(Fingerprint Bluetooth)</string>
@@ -375,7 +375,7 @@ Replace with:
 </dict>
 ```
 Don't forget to disable Intel Bluetooth kexts, find the following code:
-```
+```xml
 <dict>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
@@ -410,7 +410,7 @@ Don't forget to disable Intel Bluetooth kexts, find the following code:
 </dict>
 ```
 Change to:
-```
+```xml
 <dict>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
