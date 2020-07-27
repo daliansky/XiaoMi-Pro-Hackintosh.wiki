@@ -14,7 +14,7 @@ After that, you need to remove framebuffer patch:
 
 - **For both Clover and OC users:**
 - Open `/EFI/CLOVER (or OC)/config.plist`, delete the following code and restart:
-```
+```xml
     <key>framebuffer-fbmem</key>
     <data>AACQAA==</data>
     <key>framebuffer-stolenmem</key>
