@@ -9,7 +9,7 @@ At first, you can download the latest releases at the following links:
 ## How to Use
 - First, unzip all the packs you downloaded and copy `itlwm.kext` to `/EFI/CLOVER/kexts/Other/` or `/EFI/OC/Kexts/`.
 - If you are using OC, you need to change your `config.plist`. Open `/EFI/OC/config.plist` and find the following code:
-```
+```xml
 <dict>
   <key>BundlePath</key>
   <string>itlwm.kext</string>
@@ -19,7 +19,7 @@ At first, you can download the latest releases at the following links:
   <false/>
 ```
 Change to:
-```
+```xml
 <dict>
   <key>BundlePath</key>
   <string>itlwm.kext</string>
