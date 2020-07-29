@@ -7,7 +7,8 @@ At first, you can download the latest releases at the following links:
 
 
 ## How to Use
-- First, unzip all the packs you downloaded and copy `itlwm.kext` to `/EFI/CLOVER/kexts/Other/` or `/EFI/OC/Kexts/`.
+- First, turn off `Show Wi-Fi status in menu bar` in `SysPref - Network - Wi-Fi`.
+- Then, unzip all the packs you downloaded and copy `itlwm.kext` to `/EFI/CLOVER/kexts/Other/` or `/EFI/OC/Kexts/`.
 - If you are using OC, you need to change your `config.plist`. Open `/EFI/OC/config.plist` and find the following code:
 ```xml
 <dict>
