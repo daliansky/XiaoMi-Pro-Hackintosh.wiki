@@ -63,6 +63,7 @@
   - [BrcmPatchRAM](https://github.com/acidanthera/BrcmPatchRAM) (Optional)
 - [OpenIntelWireless](https://github.com/OpenIntelWireless)
   - [IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware)
+  - [itlwm](https://github.com/OpenIntelWireless/itlwm) (Optional)
 - [RehabMan](https://github.com/RehabMan)
   - [EAPD-Codec-Commander](https://github.com/RehabMan/EAPD-Codec-Commander)
   - [EFICheckDisabler](https://github.com/RehabMan/hack-tools/tree/master/kexts/EFICheckDisabler.kext)
