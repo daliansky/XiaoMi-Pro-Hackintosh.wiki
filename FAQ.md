@@ -69,6 +69,30 @@ A: Add `Pinyin - Simplified` in `SysPref- Keyboard - Input Sources`.
 Then, uncheck `Use the Caps Lock key to switch to and from ABC`.  
 Finally, delete `Pinyin - Simplified` and done.
 
+## SSD
+**Q: Frequent KPs on some NVMe SSDs.**
+
+A: It's probably due to the incompatibility of `NVMeFix` on your NVMe SSD. You can try to delete this kext.  
+For Clover users, delete `NVMeFix.kext` in `/CLOVER/kexts/Other/`.  
+For OC users, open `/OC/config.plist` and find the following code:
+```xml
+<key>BundlePath</key>
+  <string>NVMeFix.kext</string>
+  <key>Comment</key>
+  <string>NVMe patches</string>
+  <key>Enabled</key>
+  <true/>
+```
+Change to:
+```xml
+<key>BundlePath</key>
+  <string>NVMeFix.kext</string>
+  <key>Comment</key>
+  <string>NVMe patches</string>
+  <key>Enabled</key>
+  <false/>
+```
+
 ## Wi-Fi
 **Q: Wi-Fi is not working.**
 
