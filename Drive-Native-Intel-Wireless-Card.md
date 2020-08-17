@@ -44,6 +44,7 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 ### Use itlwm and Black80211-Catalina
 - First, make sure your macOS version >= 10.15.
 - Then, download and install OpenCore special version that supports immutablekernel loading from [acidanthera/bugtracker#1071](https://github.com/acidanthera/bugtracker/issues/1071).
+- After that, unzip all the packs you downloaded and copy `itlwm.kext` and `Black80211.kext` to `/EFI/OC/Kexts/`.
 - Open `/EFI/OC/config.plist` and find the following code:
 ```xml
 <dict>
