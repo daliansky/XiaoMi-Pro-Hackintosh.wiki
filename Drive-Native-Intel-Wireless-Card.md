@@ -11,7 +11,7 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 
 **If you want to use itlwm and Black80211-Catalina,** please download the latest releases at the following links:
 
-- https://github.com/usr-sse2/itlwm
+- https://github.com/usr-sse2/itlwm/releases
 - https://github.com/usr-sse2/Black80211-Catalina/releases
 
 
