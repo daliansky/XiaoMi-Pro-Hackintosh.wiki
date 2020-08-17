@@ -77,12 +77,12 @@ For Clover users, delete `NVMeFix.kext` in `/CLOVER/kexts/Other/`.
 For OC users, open `/OC/config.plist` and change the following code:
 ```diff
 <key>BundlePath</key>
-    <string>NVMeFix.kext</string>
-    <key>Comment</key>
-    <string>NVMe patches</string>
-    <key>Enabled</key>
--   <true/>
-+   <false/>
+	<string>NVMeFix.kext</string>
+	<key>Comment</key>
+	<string>NVMe patches</string>
+	<key>Enabled</key>
+-	<true/>
++	<false/>
 ```
 
 ## Wi-Fi
