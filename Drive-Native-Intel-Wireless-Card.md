@@ -16,25 +16,16 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 ### Use itlwm and HeliPort
 - First, turn off `Show Wi-Fi status in menu bar` in `SysPref - Network - Wi-Fi`.
 - Then, unzip all the packs you downloaded and copy `itlwm.kext` to `/EFI/CLOVER/kexts/Other/` or `/EFI/OC/Kexts/`.
-- If you are using OC, you need to change your `config.plist`. Open `/EFI/OC/config.plist` and find the following code:
-```xml
+- If you are using OC, you need to change your `config.plist`. Open `/EFI/OC/config.plist` and change the following code:
+```diff
 <dict>
-  <key>BundlePath</key>
-  <string>itlwm.kext</string>
-  <key>Comment</key>
-  <string>Intel Wi-Fi driver</string>
-  <key>Enabled</key>
-  <false/>
-```
-- Change to:
-```xml
-<dict>
-  <key>BundlePath</key>
-  <string>itlwm.kext</string>
-  <key>Comment</key>
-  <string>Intel Wi-Fi driver</string>
-  <key>Enabled</key>
-  <true/>
+    <key>BundlePath</key>
+    <string>itlwm.kext</string>
+    <key>Comment</key>
+    <string>Intel Wi-Fi driver</string>
+    <key>Enabled</key>
+-   <false/>
++   <true/>
 ```
 - Reboot, and move `HeliPort.app` to your `Applications` folder.
 - Open `HeliPort.app` and done.
@@ -45,25 +36,16 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - First, make sure your macOS version >= 10.15.
 - Then, download and install OpenCore special version that supports immutablekernel loading from [acidanthera/bugtracker#1071](https://github.com/acidanthera/bugtracker/issues/1071).
 - After that, unzip all the packs you downloaded and copy `itlwm.kext` and `Black80211.kext` to `/EFI/OC/Kexts/`.
-- Open `/EFI/OC/config.plist` and find the following code:
-```xml
+- Open `/EFI/OC/config.plist` and change the following code:
+```diff
 <dict>
-  <key>BundlePath</key>
-  <string>itlwm.kext</string>
-  <key>Comment</key>
-  <string>Intel Wi-Fi driver</string>
-  <key>Enabled</key>
-  <false/>
-```
-- Change to:
-```xml
-<dict>
-  <key>BundlePath</key>
-  <string>itlwm.kext</string>
-  <key>Comment</key>
-  <string>Intel Wi-Fi driver</string>
-  <key>Enabled</key>
-  <true/>
+    <key>BundlePath</key>
+    <string>itlwm.kext</string>
+    <key>Comment</key>
+    <string>Intel Wi-Fi driver</string>
+    <key>Enabled</key>
+-   <false/>
++   <true/>
 ```
 - Also, add these code into `Kernel - Add` section:
 ```xml
