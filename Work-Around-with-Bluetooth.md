@@ -147,6 +147,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
   - **For OC users:**
     - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
     - Open `/OC/config.plist`, change the following code:
+
 ```diff
 <dict>
 	<key>Comment</key>
@@ -220,6 +221,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
   - **For OC users:**
     - Add [SSDT-USB-FingerBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-FingerBT.aml) to `/OC/ACPI/`
     - Open `/OC/config.plist`, change the following code:
+
 ```diff
 <dict>
 	<key>Comment</key>
