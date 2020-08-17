@@ -33,9 +33,7 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - Reboot, and move `HeliPort.app` to your `Applications` folder.
 - Open `HeliPort.app` and done.
   - You need to allow software from any sources first.
-  - Run `sudo spctl --master-disable` in `Terminal.app`.
-
-
+  - Run `sudo spctl --master-disable` in `Terminal.app`.  
 ### Use itlwm and Black80211-Catalina
 - First, make sure your macOS version >= 10.15.
 - Then, download and install OpenCore special version that supports immutablekernel loading from [acidanthera/bugtracker#1071](https://github.com/acidanthera/bugtracker/issues/1071).
