@@ -22,6 +22,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
     - Add [SSDT-USB-USBBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/master/ACPI/SSDT-USB-USBBT.aml) to `/OC/ACPI/`
     - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext`, `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
     - Open `/OC/config.plist`, change the following code:
+
 ```diff
 <dict>
 	<key>Comment</key>
