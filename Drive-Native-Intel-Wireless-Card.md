@@ -74,7 +74,8 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 ## Discussion
 ### itlwm and HeliPort
 - If you have questions about the driver, please discuss them on https://gitter.im/OpenIntelWireless/itlwm
-- If you want to report bugs, please use https://github.com/OpenIntelWireless/itlwm/issues
+- If you want to report bugs, please use https://github.com/OpenIntelWireless/itlwm/issues  
+
 ### itlwm and Black80211-Catalina
 - If you have questions about the driver, please read https://github.com/usr-sse2/Black80211-Catalina/blob/master/README.md
 - If you want to report bugs, please use https://github.com/usr-sse2/Black80211-Catalina/issues
