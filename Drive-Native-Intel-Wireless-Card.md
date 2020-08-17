@@ -19,13 +19,13 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - If you are using OC, you need to change your `config.plist`. Open `/EFI/OC/config.plist` and change the following code:
 ```diff
 <dict>
-    <key>BundlePath</key>
-    <string>itlwm.kext</string>
-    <key>Comment</key>
-    <string>Intel Wi-Fi driver</string>
-    <key>Enabled</key>
--   <false/>
-+   <true/>
+	<key>BundlePath</key>
+	<string>itlwm.kext</string>
+	<key>Comment</key>
+	<string>Intel Wi-Fi driver</string>
+	<key>Enabled</key>
+-	<false/>
++	<true/>
 ```
 - Reboot, and move `HeliPort.app` to your `Applications` folder.
 - Open `HeliPort.app` and done.
@@ -39,13 +39,13 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - Open `/EFI/OC/config.plist` and change the following code:
 ```diff
 <dict>
-    <key>BundlePath</key>
-    <string>itlwm.kext</string>
-    <key>Comment</key>
-    <string>Intel Wi-Fi driver</string>
-    <key>Enabled</key>
--   <false/>
-+   <true/>
+	<key>BundlePath</key>
+	<string>itlwm.kext</string>
+	<key>Comment</key>
+	<string>Intel Wi-Fi driver</string>
+	<key>Enabled</key>
+-	<false/>
++	<true/>
 ```
 - Also, add these code into `Kernel - Add` section:
 ```xml
