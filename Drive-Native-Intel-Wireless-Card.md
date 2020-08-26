@@ -22,6 +22,8 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - If you are using OC, you need to change your `config.plist`. Open `/EFI/OC/config.plist` and change the following code:
 ```diff
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>itlwm.kext</string>
 	<key>Comment</key>
@@ -42,6 +44,8 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - Open `/EFI/OC/config.plist` and change the following code:
 ```diff
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>itlwm.kext</string>
 	<key>Comment</key>
@@ -53,6 +57,8 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - Also, add these code into `Kernel - Add` section:
 ```xml
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>Black80211.kext</string>
 	<key>Comment</key>
