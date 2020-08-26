@@ -49,6 +49,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 - Don't forget to disable Intel Bluetooth kexts, change the following code:
 ```diff
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
 	<key>Comment</key>
@@ -66,6 +68,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>IntelBluetoothInjector.kext</string>
 	<key>Comment</key>
@@ -86,6 +90,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 - Also, add these code into `Kernel - Add` section: **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
 ```xml
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>BrcmBluetoothInjector.kext</string>
 	<key>Comment</key>
@@ -102,6 +108,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>BrcmFirmwareData.kext</string>
 	<key>Comment</key>
@@ -118,6 +126,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>BrcmPatchRAM3.kext</string>
 	<key>Comment</key>
@@ -174,6 +184,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 - Don't forget to disable Intel Bluetooth kexts, change the following code:
 ```diff
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
 	<key>Comment</key>
@@ -191,6 +203,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>IntelBluetoothInjector.kext</string>
 	<key>Comment</key>
@@ -248,6 +262,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 - Don't forget to disable Intel Bluetooth kexts, change the following code:
 ```diff
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
 	<key>Comment</key>
@@ -265,6 +281,8 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 <dict>
+	<key>Arch</key>
+	<string>x86_64</string>
 	<key>BundlePath</key>
 	<string>IntelBluetoothInjector.kext</string>
 	<key>Comment</key>
