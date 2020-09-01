@@ -70,7 +70,7 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 	<key>MaxKernel</key>
 	<string></string>
 	<key>MinKernel</key>
-	<string></string>
+	<string>19.0.0</string>
 	<key>PlistPath</key>
 	<string>Contents/Info.plist</string>
 </dict>
