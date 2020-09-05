@@ -20,6 +20,38 @@ After that, you need to remove framebuffer patch:
     <key>framebuffer-stolenmem</key>
     <data>AAAwAQ==</data>
 ```
+- Optional, change `ig-platform-id` to `0x05001c59` (macOS version > 10.14) to enhance graphic performance
+```diff
+    <key>AAPL,ig-platform-id</key>
+-   <data>AAAWWQ==</data>
++   <data>BQAcWQ==</data>
+    <key>AAPL,slot-name</key>
+    <string>Internal</string>
+    <key>complete-modeset-framebuffers</key>
+    <data>AAAAAAAAAAE=</data>
+    <key>device-id</key>
+    <data>FlkAAA==</data>
+    <key>force-online</key>
+    <data>AQAAAA==</data>
+    <key>force-online-framebuffers</key>
+    <data>AAAAAAAAAAE=</data>
+-   <key>framebuffer-con0-enable</key>
+-   <data>AQAAAA==</data>
+-   <key>framebuffer-con0-flags</key>
+-   <data>mAQAAA==</data>
+    <key>framebuffer-con1-enable</key>
+    <data>AQAAAA==</data>
+-   <key>framebuffer-con1-flags</key>
+-   <data>xwMAAA==</data>
+    <key>framebuffer-con1-pipe</key>
+    <data>CgAAAA==</data>
+    <key>framebuffer-con1-type</key>
+    <data>AAgAAA==</data>
+    <key>framebuffer-con2-enable</key>
+    <data>AQAAAA==</data>
+-   <key>framebuffer-con2-flags</key>
+-   <data>xwMAAA==</data>
+```
 
 ## Credits
 - [Rehabman](https://www.tonymacx86.com/members/rehabman.429483)
