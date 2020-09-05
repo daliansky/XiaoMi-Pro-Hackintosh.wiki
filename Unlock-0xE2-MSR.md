@@ -14,9 +14,9 @@ After that, you should delete OC MSR 0xE2 patch.
 
 Open `/EFI/OC/config.plist`, change the following code:
 ```diff
-  <key>AppleXcpmCfgLock</key>
-- <true/>
-+ <false/>
+	<key>AppleXcpmCfgLock</key>
+-	<true/>
++	<false/>
 ```
 
 
