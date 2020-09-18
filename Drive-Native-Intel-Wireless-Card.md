@@ -44,8 +44,8 @@ The latest release of `HeliPort` can be found at the following link:
   - Run `sudo spctl --master-disable` in `Terminal.app`.  
 
 ### Use AirportItlwm
-- Remove `itlwm` and `HeliPort` and turn on `Show Wi-Fi status in menu bar` in `SysPref - Network - Wi-Fi`.
 - First, make sure your macOS version >= 10.15, and only OpenCore bootloader is considered in this instruction.
+- Remove `itlwm` and `HeliPort` and turn on `Show Wi-Fi status in menu bar` in `SysPref - Network - Wi-Fi`.
 - Then, unzip the pack you downloaded and copy `AirportItlwm.kext` to `/EFI/OC/Kexts/`.
 - Open `/EFI/OC/config.plist` and change the following code:
 ```diff
@@ -78,4 +78,4 @@ The latest release of `HeliPort` can be found at the following link:
 - If you want to report bugs, please use https://github.com/OpenIntelWireless/itlwm/issues
 
 ## Credits
-- Thanks to [OpenIntelWireless](https://github.com/OpenIntelWireless) for providing [HeliPort](https://github.com/OpenIntelWireless/HeliPort) and [itlwm](https://github.com/OpenIntelWireless/itlwm).
+- Thanks to [OpenIntelWireless](https://github.com/OpenIntelWireless) for providing [AirportItlwm](https://github.com/OpenIntelWireless/itlwm), [HeliPort](https://github.com/OpenIntelWireless/HeliPort), and [itlwm](https://github.com/OpenIntelWireless/itlwm).
