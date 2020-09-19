@@ -77,5 +77,6 @@ The latest release of `HeliPort` can be found at the following link:
 - If you have questions about the driver, please discuss them on https://gitter.im/OpenIntelWireless/itlwm
 - If you want to report bugs, please use https://github.com/OpenIntelWireless/itlwm/issues
 
+
 ## Credits
 - Thanks to [OpenIntelWireless](https://github.com/OpenIntelWireless) for providing [AirportItlwm](https://github.com/OpenIntelWireless/itlwm), [HeliPort](https://github.com/OpenIntelWireless/HeliPort), and [itlwm](https://github.com/OpenIntelWireless/itlwm).
