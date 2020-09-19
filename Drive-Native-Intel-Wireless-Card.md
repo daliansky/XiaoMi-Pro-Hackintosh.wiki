@@ -4,7 +4,7 @@ In this instruction, we will introduce two ways to drive our Intel Wireless Card
 - **[Use itlwm and HeliPort](#use-itlwm-and-heliport)**
 - **[Use AirportItlwm](#use-airportitlwm)**
 
-The latest releases of `AirportItlwm` and `itlwm` can be found at the following links:
+The latest releases of `AirportItlwm` and `itlwm` can be found at the following link:
 
 - https://github.com/OpenIntelWireless/itlwm/releases
 
