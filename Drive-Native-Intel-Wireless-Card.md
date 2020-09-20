@@ -44,9 +44,19 @@ The latest release of `HeliPort` can be found at the following link:
   - Run `sudo spctl --master-disable` in `Terminal.app`.  
 
 ### Use AirportItlwm
-- First, make sure your macOS version >= 10.15, and only OpenCore bootloader is considered in this instruction.
+- First, make sure your macOS version >= 10.15.
 - Remove `itlwm` and `HeliPort` and turn on `Show Wi-Fi status in menu bar` in `SysPref - Network - Wi-Fi`.
-- Then, unzip the pack you downloaded and copy `AirportItlwm.kext` to `/EFI/OC/Kexts/`.
+- Then, unzip the pack you downloaded and copy `AirportItlwm.kext` to `/EFI/CLOVER/kexts/Other` or `/EFI/OC/Kexts/`.
+#### For Clover users
+- Open `/EFI/CLOVER/config.plist` and add the following code to `KernelAndKextPatches - ForceKextsToLoad`:
+```xml
+<key>ForceKextsToLoad</key>
+<array>
+	<string>\System\Library\Extensions\IO80211Family.kext</string>
+</array>
+```
+
+#### For OpenCore users
 - Open `/EFI/OC/config.plist` and change the following code:
 ```diff
 <dict>
