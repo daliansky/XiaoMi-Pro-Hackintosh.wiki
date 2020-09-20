@@ -70,6 +70,15 @@ The latest release of `HeliPort` can be found at the following link:
 	<key>Enabled</key>
 -	<false/>
 +	<true/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/AirportItlwm</string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string>19.0.0</string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
 ```
 - Also, change your `SecureBootModel` to allow loading immutablekernel. If your macOS version >= macOS11 (KernelCollection), you don't need to do the following steps:
 ```diff
@@ -81,6 +90,33 @@ The latest release of `HeliPort` can be found at the following link:
 	<key>SecureBootModel</key>
 -	<string>Disabled</string>
 +	<string>Default</string>
+```
+- If the above method does not work, you can force loading `IO80211Family`. Open `/EFI/OC/config.plist` and change the following code:
+```diff
+<key>Force</key>
+<array>
+	<dict>
+		<key>Arch</key>
+		<string>Any</string>
+		<key>BundlePath</key>
+		<string>System/Library/Extensions/IO80211Family.kext</string>
+		<key>Comment</key>
+		<string></string>
+		<key>Enabled</key>
+-		<false/>
++		<true/>
+		<key>Identifier</key>
+		<string>com.apple.iokit.IO80211Family</string>
+		<key>ExecutablePath</key>
+		<string>Contents/MacOS/IO80211Family</string>
+		<key>MaxKernel</key>
+		<string>19.99.99</string>
+		<key>MinKernel</key>
+		<string></string>
+		<key>PlistPath</key>
+		<string>Contents/Info.plist</string>
+	</dict>
+</array>
 ```
 
 
