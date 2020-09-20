@@ -47,6 +47,7 @@ The latest release of `HeliPort` can be found at the following link:
 - First, make sure your macOS version >= 10.15.
 - Remove `itlwm` and `HeliPort` and turn on `Show Wi-Fi status in menu bar` in `SysPref - Network - Wi-Fi`.
 - Then, unzip the pack you downloaded and copy `AirportItlwm.kext` to `/EFI/CLOVER/kexts/Other` or `/EFI/OC/Kexts/`.
+
 #### For Clover users
 - Open `/EFI/CLOVER/config.plist` and add the following code to `KernelAndKextPatches - ForceKextsToLoad`:
 ```xml
