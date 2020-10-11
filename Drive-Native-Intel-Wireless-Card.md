@@ -91,7 +91,7 @@ The latest release of `HeliPort` can be found at the following link:
 -	<string>Disabled</string>
 +	<string>Default</string>
 ```
-- If the above method does not work, you can force loading `IO80211Family`. Open `/EFI/OC/config.plist` and change the following code:
+- If the above method does not work, reverse changes on `DmgLoading` and `SecureBootModel`, then force loading `IO80211Family`. Open `/EFI/OC/config.plist` and change the following code:
 ```diff
 <key>Force</key>
 <array>
