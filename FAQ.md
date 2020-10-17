@@ -8,7 +8,7 @@ NOTE: `PM981` SSD's model number starts with `MZVLB`, and `PM961` SSD's model nu
 ## Audio
 **Q: Headphones or microphones are not working.**
 
-A: If headphones or microphones are not working, please use [ALCPlugFix](https://github.com/daliansky/XiaoMi-Pro/tree/master/ALCPlugFix/README.md). You may need to replug headphone after every boot.
+A: If headphones or microphones are not working, please use [ALCPlugFix](https://github.com/daliansky/XiaoMi-Pro/tree/master/ALCPlugFix/README.md). You may need to replug headphones after every boot. Also, you should avoid hot restart from Windows.
 
 ## Bluetooth
 **Q: Bluetooth is not working after long sleep or hard restart.**
