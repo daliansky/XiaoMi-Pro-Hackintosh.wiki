@@ -20,6 +20,8 @@
 
 [[设置64mb动态显存]]
 
+[[Undervolt]]
+
 [[Unlock 0xE2 MSR]]
 
 [[解锁0xE2寄存器]]
