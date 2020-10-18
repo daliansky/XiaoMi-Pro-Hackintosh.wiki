@@ -54,7 +54,7 @@ Sorry for any mistake in English.
 
 
 ## Credits
-This guide was originally published in fragments [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389)and [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389).
+This guide was originally published in fragments [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389) and [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389).
 Thanks all the help and support!
 Not in any order, thank you all by your contribution to the issues above:
 - @fladnaG86
