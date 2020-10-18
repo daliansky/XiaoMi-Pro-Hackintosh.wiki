@@ -1,0 +1,71 @@
+# Undervolt
+Last Update: 19/10/2020
+
+## What is this?
+Undervolt is an well known process by the enthusiasts done in order to reduce the working voltage, mostly, of CPU’s and have better results of it.
+
+To better understand this process, it’s nice to know some geeky “How it’s made”. 
+All CPU’s and GPU’s are made from processing cores. They also are made of silicon wafers, which, after applying the structure in process called photolitography, are cut into individual pieces. ‘The wafers themselves are made of almost monolithic and very pure crystalline silicon, and then additionally polished and cleaned with acid. Nevertheless, perfect homogenity is not achieved. Minimal flaws determine how high the system will overclock and what voltage will work stable. Knowing this, manufacturers use some form of averaging, examine a larger pool of manufactured cores to determine the optimal values for clock frequency and voltage. On the one hand, these values must guarantee good performance, but on the other hand - keep power consumption within reason and not bring more costs (by too many rejects due to instability). In mass production, averaging is necessary but, as you know, it does not help in optimization, in any way.’
+So all CPU’s and GPU’s are different despite being manufactured in the same way. To ensure the optimal stability and keep the production costs low, manufactures put on these a voltage safety margin. We can reduce this margin (in case of undervolt, worst case scenario is turn off due to lack of voltage) and extract some free goodies.
+
+Advantages:
+- Less consumed power (laptop’s battery friendly)
+- Less heat
+- More performance
+- Doesn’t damage the hardware
+
+Disadvantages:
+- Stability issues if done wrong (working voltage needed)
+
+As we can see, it’s a really safe process and can give us a good free improvement. But it’s said that is a [endangered process on Intel side](https://www.notebookcheck.net/Intel-and-OEMs-have-killed-undervolting-and-there-is-little-that-you-can-do-about-it.477330.0.html "Intel and OEMs have killed undervolting and there is little that you can do about it").
+
+## How to do it?
+I made this guide in order to be as simple as possible and try to keep EFI clean. To achieve that, until now the best solution I found is to use an app (Power Manager) that activates the undervolt script (using the VoltageShift.kext) every time Mac is unlocked (after boot and after suspend). This app is very light on RAM (+-4MB). Other option is creating a LauchDaemon to run every 30m, more info [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389#issuecomment-627668995 "Menchen Quote").
+
+### Requirements 
+- Voltage unlocked in BIOS (tested on v906) - see more [here](https://github.com/Cr0wTom/Mi-Notebook-Pro-Mods) (“Enable CPU undervolting feature”).
+- Power Manager app, check [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing).
+### Guide
+1. Download ‘VoltageShift_replace_kext.zip’, unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
+
+2. Inside “voltageshift” folder you must write your password (of you login profile) in the files “voltage_info.command” and “voltage_set.command” where is said `“PutYourPasswordHere”`.
+	You can set your voltage in the file “voltage_set.command” on the line 4:
+	`echo "PutYourPasswordHere"|sudo -S ./voltageshift offset -100 -60 -100`, by order: decrease 100mV on CPU, decrease 60mV on GPU, decrease 100mV on Cache Memory (these values are stable, but you can execute the file and test others). Lately I have been using -107 -73 -107 (it’s stable for me, but for you may not be).
+
+	WARNING: If you’d like to test lower values you must have to do it now! Make an exhaustive test before you proceed! If you follow this guide and restart with unstable values, you pretty done my friend… Don’t do it!!
+
+	After execute the “voltage_set.command” file, you have, more or less, this output, you are good.
+	![voltageshift_set.command output](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_1.png)
+
+3. Install the Power Manager App, and import my custom Schedule File into the app.
+	![Import Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_2.png)
+
+4. Confirm that you start the app (upper left corner).
+	
+![Start the app](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_3.png)
+
+5. That’s it :)
+
+
+## Support
+If you have any questions or if there is an error, please tell me - make an issue about it. All the help is welcome ;)
+
+Sorry for any mistake in English.
+
+
+## Credits
+This guide was originally published in fragments [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389)and [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389).
+Thanks all the help and support!
+Not in any order, thank you all by your contribution to the issues above:
+- @fladnaG86
+- @Menchen
+- @stevezhengshiqi 
+- @ManuGithubSteam
+- @artemis77799
+- @MidnightSong
+- @Parthvsquare
+- @Salvatore95
+- @greenguyy
+- @Mikes0
+
+Excerpt taken from the site: [dreammachines.eu/](https://dreammachines.eu/en/article_oc "Article OC")
