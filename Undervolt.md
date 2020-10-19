@@ -37,7 +37,7 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 	After execute the “voltage_set.command” file, you have, more or less, this output, you are good.
 	![voltageshift_set.command output](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_1.png)
 
-3. Install the Power Manager App, and import my custom Schedule File into the app.
+3. Install the Power Manager App, and import [my custom Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/Undervolt/VoltageShift.schedule.file.for.Power.Manager.zip) into the app.
 	![Import Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_2.png)
 
 4. Confirm that you start the app (upper left corner).
