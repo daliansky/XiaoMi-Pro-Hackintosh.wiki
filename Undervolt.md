@@ -26,7 +26,7 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 - Voltage unlocked in BIOS (tested on v906) - see more [here](https://github.com/Cr0wTom/Mi-Notebook-Pro-Mods) (“Enable CPU undervolting feature”).
 - Power Manager app, check [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing).
 ### Guide
-1. Download ‘VoltageShift_replace_kext.zip’, unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
+1. Download ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/Undervolt/VoltageShift_replace_kext.zip), unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
 
 2. Inside “voltageshift” folder you must write your password (of you login profile) in the files “voltage_info.command” and “voltage_set.command” where is said `“PutYourPasswordHere”`.
 	You can set your voltage in the file “voltage_set.command” on the line 4:
