@@ -118,7 +118,29 @@ The latest release of `HeliPort` can be found at the following link:
 	</dict>
 </array>
 ```
-
+- For macOS10.13 users, you also need to force load `corecapture.kext`. Add the following code before the `IO80211Family.kext` entry:
+```xml
+	<dict>
+		<key>Arch</key>
+		<string>Any</string>
+		<key>BundlePath</key>
+		<string>System/Library/Extensions/corecapture.kext</string>
+		<key>Comment</key>
+		<string></string>
+		<key>Enabled</key>
+		<true/>
+		<key>Identifier</key>
+		<string>com.apple.driver.corecapture</string>
+		<key>ExecutablePath</key>
+		<string>Contents/MacOS/corecapture</string>
+		<key>MaxKernel</key>
+		<string>17.99.99</string>
+		<key>MinKernel</key>
+		<string>17.0.0</string>
+		<key>PlistPath</key>
+		<string>Contents/Info.plist</string>
+	</dict>
+```
 
 ## Discussion
 - If you have questions about the driver, please discuss them on https://gitter.im/OpenIntelWireless/itlwm
