@@ -1,5 +1,5 @@
 # Undervolt
-Last Update: 23/10/2020
+Last Update: 24/10/2020
 
 ## What is this?
 Undervolt is a well-known process done by enthusiasts to reduce the working voltage of the CPU (in this case) in order to obtain better results.
@@ -20,7 +20,7 @@ Disadvantages:
 As we can see, it’s a really safe process and can give us a good free improvement. But it’s said that is a [endangered process on Intel side](https://www.notebookcheck.net/Intel-and-OEMs-have-killed-undervolting-and-there-is-little-that-you-can-do-about-it.477330.0.html "Intel and OEMs have killed undervolting and there is little that you can do about it").
 
 ## How to do it?
-I made this guide in order to be as simple as possible and try to keep EFI clean. To achieve that, until now the best solution I found is to use an app (Power Manager) that activates the undervolt script (using the VoltageShift.kext) every time Mac is unlocked (after boot and after suspend). This app is very light on RAM (+-4MB). Other option is creating a LauchDaemon to run every 30m, more info [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389#issuecomment-627668995 "Menchen Quote").
+I made this guide in order to be as simple as possible and try to keep EFI clean. To achieve that, until now the best solution I found is to use an app (Power Manager) that activates the undervolt script (using the VoltageShift.kext) every time Mac is unlocked (after boot and after suspend). This app is very light on RAM (+-4MB). Other option is creating a LauchDaemon to run every 30min, more info [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389#issuecomment-627668995 "Menchen Quote") and every 60min [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/180).
 
 ### Requirements 
 - Voltage unlocked in BIOS (tested on v906) - see more [here](https://github.com/Cr0wTom/Mi-Notebook-Pro-Mods) (“Enable CPU undervolting feature”).
