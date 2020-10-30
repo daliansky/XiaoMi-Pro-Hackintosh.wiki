@@ -43,7 +43,7 @@ When you want to switch OS, press `Esc` during startup to call the boot menu.
 
 A: Turn on `AudioSupport` and `PlayChime` in `/OC/config.plist - UEFI - Audio`.
 
-**Q: [OC] Can't use Boot Camp.**
+**Q: [OC] Can't use `Boot Camp`.**
 
 A: Disable `CustomSMBIOSGuid` in `/OC/config.plist - Kernel - Quirks` and change `PlatformInfo - UpdateSMBIOSMode` to `Create`.
 
