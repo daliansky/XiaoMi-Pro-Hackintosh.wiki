@@ -53,6 +53,7 @@ The latest release of `HeliPort` can be found at the following link:
 ```xml
 <key>ForceKextsToLoad</key>
 <array>
+	<string>\System\Library\Extensions\corecapture.kext</string>
 	<string>\System\Library\Extensions\IO80211Family.kext</string>
 </array>
 ```
@@ -75,7 +76,7 @@ The latest release of `HeliPort` can be found at the following link:
 	<key>MaxKernel</key>
 	<string></string>
 	<key>MinKernel</key>
-	<string>19.0.0</string>
+	<string>17.0.0</string>
 	<key>PlistPath</key>
 	<string>Contents/Info.plist</string>
 </dict>
@@ -99,6 +100,27 @@ The latest release of `HeliPort` can be found at the following link:
 		<key>Arch</key>
 		<string>Any</string>
 		<key>BundlePath</key>
+		<string>System/Library/Extensions/corecapture.kext</string>
+		<key>Comment</key>
+		<string></string>
+		<key>Enabled</key>
+-		<false/>
++		<true/>
+		<key>Identifier</key>
+		<string>com.apple.driver.corecapture</string>
+		<key>ExecutablePath</key>
+		<string>Contents/MacOS/corecapture</string>
+		<key>MaxKernel</key>
+		<string>19.99.99</string>
+		<key>MinKernel</key>
+		<string>17.0.0</string>
+		<key>PlistPath</key>
+		<string>Contents/Info.plist</string>
+	</dict>
+	<dict>
+		<key>Arch</key>
+		<string>Any</string>
+		<key>BundlePath</key>
 		<string>System/Library/Extensions/IO80211Family.kext</string>
 		<key>Comment</key>
 		<string></string>
@@ -112,34 +134,11 @@ The latest release of `HeliPort` can be found at the following link:
 		<key>MaxKernel</key>
 		<string>19.99.99</string>
 		<key>MinKernel</key>
-		<string></string>
-		<key>PlistPath</key>
-		<string>Contents/Info.plist</string>
-	</dict>
-</array>
-```
-- For macOS10.13 users, you also need to force load `corecapture.kext`. Add the following code before the `IO80211Family.kext` entry:
-```xml
-	<dict>
-		<key>Arch</key>
-		<string>Any</string>
-		<key>BundlePath</key>
-		<string>System/Library/Extensions/corecapture.kext</string>
-		<key>Comment</key>
-		<string></string>
-		<key>Enabled</key>
-		<true/>
-		<key>Identifier</key>
-		<string>com.apple.driver.corecapture</string>
-		<key>ExecutablePath</key>
-		<string>Contents/MacOS/corecapture</string>
-		<key>MaxKernel</key>
-		<string>17.99.99</string>
-		<key>MinKernel</key>
 		<string>17.0.0</string>
 		<key>PlistPath</key>
 		<string>Contents/Info.plist</string>
 	</dict>
+</array>
 ```
 
 
