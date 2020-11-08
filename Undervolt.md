@@ -49,9 +49,9 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 
 
 ## Support
-If you have any questions or if there is an error, please tell me - make an issue about it. All the help is welcome ;)
+If you have any questions or if you found any bug, please tell us - make an issue about it. All help is welcome ;)
 
-Sorry for any mistake in English.
+Sorry for any typo.
 
 
 ## Credits
