@@ -1,5 +1,6 @@
 # Undervolt
-Last Update: 24/10/2020
+Last Update: 08/11/2020
+- Fix PowerManager Schedule File, now undervolt (set file) is activated at the startup.
 
 ## What is this?
 Undervolt is a well-known process done by enthusiasts to reduce the working voltage of the CPU (in this case) in order to obtain better results.
@@ -24,7 +25,7 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 
 ### Requirements 
 - Voltage unlocked in BIOS (tested on v906) - see more [here](https://github.com/Cr0wTom/Mi-Notebook-Pro-Mods) (“Enable CPU undervolting feature”).
-- Power Manager app, check [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing).
+- Power Manager app, download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing).
 ### Guide
 1. Download ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/Undervolt/VoltageShift_replace_kext.zip), unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
 
@@ -37,7 +38,7 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 	After execute the “voltage_set.command” file, you have, more or less, this output, you are good.
 	![voltageshift_set.command output](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_1.png)
 
-3. Install the Power Manager App, and import [my custom Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/Undervolt/VoltageShift.schedule.file.for.Power.Manager.zip) into the app.
+3. Install the Power Manager App (download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing)), and import [my custom Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/Undervolt/VoltageShift-PowerManager_schedule_file_v2.zip) into the app.
 	![Import Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_2.png)
 
 4. Confirm that you start the app (upper left corner).
