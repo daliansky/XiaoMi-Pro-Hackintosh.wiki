@@ -1,12 +1,11 @@
 ## Introduction
 ~~As we know, the Bluetooth would be invalid after a long sleep or hard restart. Because there're no driver for Intel Bluetooth in macOS, the Bluetooth hardware is not able to receive firmware from Hack. As a result, you need to warm restart from Windows to get Bluetooth run. There're three ways to get a better BT experience:~~
 
-Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmware](https://github.com/zxystd/IntelBluetoothFirmware), which let the native Intel Bluetooth work. However, the current Intel BT driver may cause sleep problems and does not support some Bluetooth devices. Here are some suggestions for better BT experience: 
+Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmware](https://github.com/zxystd/IntelBluetoothFirmware), which let the native Intel Bluetooth work. However, the current Intel BT driver does not support some Bluetooth devices. Here are some suggestions for better BT experience: 
 
 - **[Insert a USB Bluetooth / Disable the original one](#insert-a-usb-bluetooth--disable-the-original-one)**
 - **[Solder D+ and D- wires to the WLAN_LTE slot](#solder-d-and-d--wires-to-the-wlan_lte-slot)**
 - **[Solder D+ and D- wires to the fingerprint slot](#solder-d-and-d--wires-to-the-fingerprint-slot)**
-- **[Use VM to upload Bluetooth firmware](#use-vm-to-upload-bluetooth-firmware)**
 
 ---
 
@@ -300,8 +299,3 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 ```
----
-
-
-### Use VM to upload Bluetooth firmware
-  - Read [#262](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/262)
