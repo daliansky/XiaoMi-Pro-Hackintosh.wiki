@@ -102,7 +102,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>MaxKernel</key>
 	<string></string>
 	<key>MinKernel</key>
-	<string>13.0.0</string>
+	<string>14.0.0</string>
 	<key>PlistPath</key>
 	<string>Contents/Info.plist</string>
 </dict>
@@ -120,7 +120,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>MaxKernel</key>
 	<string></string>
 	<key>MinKernel</key>
-	<string>13.0.0</string>
+	<string>14.0.0</string>
 	<key>PlistPath</key>
 	<string>Contents/Info.plist</string>
 </dict>
@@ -138,7 +138,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>MaxKernel</key>
 	<string></string>
 	<key>MinKernel</key>
-	<string>13.0.0</string>
+	<string>19.0.0</string>
 	<key>PlistPath</key>
 	<string>Contents/Info.plist</string>
 </dict>
