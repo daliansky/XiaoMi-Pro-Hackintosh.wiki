@@ -41,7 +41,8 @@ When you want to switch OS, press `Esc` during startup to call the boot menu.
 
 **Q: [OC] How to enable startup chime?**
 
-A: Turn on `AudioSupport` and `PlayChime` in `/OC/config.plist - UEFI - Audio`.
+A: If you are using macOS Big Sur, go to `SysPref - Sound` and turn on `Play sound on startup`.  
+For macOS version  < Big Sur, open `Terminal.app` and run `sudo nvram StartupMute=%00`.
 
 **Q: [OC] Can't use `Boot Camp`.**
 
