@@ -60,7 +60,7 @@ The latest release of `HeliPort` can be found at the following link:
 
 #### For OpenCore users
 - Open `/EFI/OC/config.plist` and add the following code:
-```diff
+```xml
 <dict>
 	<key>Arch</key>
 	<string>x86_64</string>
@@ -92,7 +92,7 @@ The latest release of `HeliPort` can be found at the following link:
 +	<string>Default</string>
 ```
 - If the above method does not work, reverse changes on `DmgLoading` and `SecureBootModel`, then force loading `IO80211Family`. Open `/EFI/OC/config.plist` and add the following code:
-```diff
+```xml
 <key>Force</key>
 <array>
 	<dict>
