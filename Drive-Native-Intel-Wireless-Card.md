@@ -59,7 +59,7 @@ The latest release of `HeliPort` can be found at the following link:
 ```
 
 #### For OpenCore users
-- Open `/EFI/OC/config.plist` and change the following code:
+- Open `/EFI/OC/config.plist` and add the following code:
 ```diff
 <dict>
 	<key>Arch</key>
@@ -69,8 +69,7 @@ The latest release of `HeliPort` can be found at the following link:
 	<key>Comment</key>
 	<string>Intel Wi-Fi driver</string>
 	<key>Enabled</key>
--	<false/>
-+	<true/>
+	<true/>
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/AirportItlwm</string>
 	<key>MaxKernel</key>
@@ -92,7 +91,7 @@ The latest release of `HeliPort` can be found at the following link:
 -	<string>Disabled</string>
 +	<string>Default</string>
 ```
-- If the above method does not work, reverse changes on `DmgLoading` and `SecureBootModel`, then force loading `IO80211Family`. Open `/EFI/OC/config.plist` and change the following code:
+- If the above method does not work, reverse changes on `DmgLoading` and `SecureBootModel`, then force loading `IO80211Family`. Open `/EFI/OC/config.plist` and add the following code:
 ```diff
 <key>Force</key>
 <array>
@@ -104,8 +103,7 @@ The latest release of `HeliPort` can be found at the following link:
 		<key>Comment</key>
 		<string></string>
 		<key>Enabled</key>
--		<false/>
-+		<true/>
+		<true/>
 		<key>Identifier</key>
 		<string>com.apple.driver.corecapture</string>
 		<key>ExecutablePath</key>
@@ -125,8 +123,7 @@ The latest release of `HeliPort` can be found at the following link:
 		<key>Comment</key>
 		<string></string>
 		<key>Enabled</key>
--		<false/>
-+		<true/>
+		<true/>
 		<key>Identifier</key>
 		<string>com.apple.iokit.IO80211Family</string>
 		<key>ExecutablePath</key>
