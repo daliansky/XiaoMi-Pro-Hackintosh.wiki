@@ -104,10 +104,10 @@ The latest release of `HeliPort` can be found at the following link:
 		<string></string>
 		<key>Enabled</key>
 		<true/>
-		<key>Identifier</key>
-		<string>com.apple.driver.corecapture</string>
 		<key>ExecutablePath</key>
 		<string>Contents/MacOS/corecapture</string>
+		<key>Identifier</key>
+		<string>com.apple.driver.corecapture</string>
 		<key>MaxKernel</key>
 		<string>19.99.99</string>
 		<key>MinKernel</key>
