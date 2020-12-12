@@ -6,7 +6,7 @@ According to [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prea
 However, I found that 32mb DVMT seems don't support 4K display even with `-cdfon` boot argument in the XiaoMi-Pro case. Set DVMT to 64mb and remove framebuffer patch could let our hacks natively support 4K.
 
 ## How to Install
-[Cyb](http://4pda.ru/forum/index.php?showuser=914121) and [FallenChromium](https://github.com/FallenChromium) created script to set DVMT. Please download [DVMT_and_0xE2_fix](https://github.com/daliansky/XiaoMi-Pro/tree/master/BIOS/DVMT_and_0xE2_fix) and read [README](https://github.com/daliansky/XiaoMi-Pro/tree/master/BIOS/DVMT_and_0xE2_fix/README.md) to set DVMT to 64mb.
+[Cyb](http://4pda.ru/forum/index.php?showuser=914121) and [FallenChromium](https://github.com/FallenChromium) created script to set DVMT. Please download [DVMT_and_0xE2_fix](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/tree/main/BIOS/DVMT_and_0xE2_fix) and read [README](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/tree/main/BIOS/DVMT_and_0xE2_fix/README.md) to set DVMT to 64mb.
 
 **ATTENTION: HDMI ports use HDMI 1.4 protocol, which means only support 4K 30Hz HDMI.**
 
