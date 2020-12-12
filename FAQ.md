@@ -8,7 +8,7 @@ NOTE: `PM981` SSD's model number starts with `MZVLB`, and `PM961` SSD's model nu
 ## Audio
 **Q: Headphones or microphones are not working.**
 
-A: If headphones or microphones are not working, please use [ALCPlugFix](https://github.com/daliansky/XiaoMi-Pro/tree/master/ALCPlugFix/README.md). You may need to replug headphones after every boot. Also, you should avoid hot restart from Windows.
+A: If headphones or microphones are not working, please use [ALCPlugFix](https://github.com/daliansky/XiaoMi-Pro/tree/main/ALCPlugFix/README.md). You may need to replug headphones after every boot. Also, you should avoid hot restart from Windows.
 
 ## Bluetooth
 **Q: Bluetooth is not working after long sleep or hard restart.**
@@ -27,7 +27,7 @@ For OC users, press `Esc` to enter the boot menu during startup. Then, press `Sp
 
 **Q: [Clover] Fail to boot in Windows/Linux by using Clover, but able to boot by pressing `F12` and select OS.**
 
-A: Many people met this problem by using the new version of `AptioMemoryFix.efi`. A workaround is to replace `/CLOVER/drivers/UEFI/AptioMemoryFix.efi` (or `OcQuirks.efi`, `OpenRuntime.efi`, and `OcQuirks.plist`) with an [older version](https://github.com/daliansky/XiaoMi-Pro/raw/master/Docs/Drivers/AptioMemoryFix.efi).
+A: Many people met this problem by using the new version of `AptioMemoryFix.efi`. A workaround is to replace `/CLOVER/drivers/UEFI/AptioMemoryFix.efi` (or `OcQuirks.efi`, `OpenRuntime.efi`, and `OcQuirks.plist`) with an [older version](https://github.com/daliansky/XiaoMi-Pro/raw/main/Docs/Drivers/AptioMemoryFix.efi).
 
 **Q: [Clover] `FileVault` encrypted the macOS partition and the partition does not show up.**
 
