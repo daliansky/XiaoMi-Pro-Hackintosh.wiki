@@ -27,7 +27,7 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 - Voltage unlocked in BIOS (tested on v906) - see more [here](https://github.com/Cr0wTom/Mi-Notebook-Pro-Mods) (“Enable CPU undervolting feature”).
 - Power Manager app, download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing).
 ### Guide
-1. Download ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/Undervolt/VoltageShift_replace_kext.zip), unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
+1. Download ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift_replace_kext.zip), unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
 
 2. Inside “voltageshift” folder you must write your password (of you login profile) in the files “voltage_info.command” and “voltage_set.command” where is said `“PutYourPasswordHere”`.
 	You can set your voltage in the file “voltage_set.command” on the line 4:
@@ -36,14 +36,14 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 	WARNING: If you’d like to test lower values you must have to do it now! Make an exhaustive test before you proceed! If you follow this guide and restart with unstable values, you pretty done my friend… Don’t do it!!
 
 	After execute the “voltage_set.command” file, you have, more or less, this output, you are good.
-	![voltageshift_set.command output](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_1.png)
+	![voltageshift_set.command output](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/img/wiki_undervolt_1.png)
 
-3. Install the Power Manager App (download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing)), and import [my custom Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/Undervolt/VoltageShift-PowerManager_schedule_file_v2.zip) into the app.
-	![Import Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_2.png)
+3. Install the Power Manager App (download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing)), and import [my custom Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift-PowerManager_schedule_file_v2.zip) into the app.
+	![Import Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/img/wiki_undervolt_2.png)
 
 4. Confirm that you start the app (upper left corner).
 	
-![Start the app](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/master/Docs/img/wiki_undervolt_3.png)
+![Start the app](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/img/wiki_undervolt_3.png)
 
 5. That’s it :)
 
