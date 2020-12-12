@@ -56,6 +56,7 @@
   - [HibernationFixup](https://github.com/acidanthera/HibernationFixup)
   - [Lilu](https://github.com/acidanthera/Lilu)
   - [NVMeFix](https://github.com/acidanthera/NVMeFix)
+  - [RestrictEvents](https://github.com/acidanthera/RestrictEvents)
   - [VirtualSMC](https://github.com/acidanthera/VirtualSMC)
   - [VoodooInput](https://github.com/acidanthera/VoodooInput)
   - [VoodooPS2](https://github.com/acidanthera/VoodooPS2)
@@ -66,7 +67,6 @@
   - [IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware)
 - [RehabMan](https://github.com/RehabMan)
   - [EAPD-Codec-Commander](https://github.com/RehabMan/EAPD-Codec-Commander)
-  - [EFICheckDisabler](https://github.com/RehabMan/hack-tools/tree/master/kexts/EFICheckDisabler.kext)
   - [OS-X-Null-Ethernet](https://github.com/RehabMan/OS-X-Null-Ethernet)
   - [SATA-unsupported](https://github.com/RehabMan/hack-tools/tree/master/kexts/SATA-unsupported.kext)
 - [VoodooI2C](https://github.com/VoodooI2C)
@@ -76,7 +76,7 @@
 ## UEFI Drivers Used
 
 - [Acidanthera](https://github.com/acidanthera)
-  - [AppleSupportPkg](https://github.com/acidanthera/AppleSupportPkg)
+  - ~~[AppleSupportPkg](https://github.com/acidanthera/AppleSupportPkg)~~
   - ~~[AptioFixPkg](https://github.com/acidanthera/AptioFixPkg)~~
   - [OcBinaryData](https://github.com/acidanthera/OcBinaryData)
 
