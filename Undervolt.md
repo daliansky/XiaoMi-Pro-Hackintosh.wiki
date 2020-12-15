@@ -1,6 +1,6 @@
 # Undervolt
-Last Update: 08/11/2020
-- Fix PowerManager Schedule File, now undervolt (set file) is activated at the startup.
+Last Update: 14/12/2020
+- ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift_replace_kext.zip) not working on BigSur (11.x), looking to solve it!
 
 ## What is this?
 Undervolt is a well-known process done by enthusiasts to reduce the working voltage of the CPU (in this case) in order to obtain better results.
@@ -22,6 +22,11 @@ As we can see, it’s a really safe process and can give us a good free improvem
 
 ## How to do it?
 I made this guide in order to be as simple as possible and try to keep EFI clean. To achieve that, until now the best solution I found is to use an app (Power Manager) that activates the undervolt script (using the VoltageShift.kext) every time Mac is unlocked (after boot and after suspend). This app is very light on RAM (+-4MB). Other option is creating a LauchDaemon to run every 30min, more info [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389#issuecomment-627668995 "Menchen Quote") and every 60min [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/180).
+
+### Compatibility
+- Not working on BigSur
+- Confirmed working on Catalina
+
 
 ### Requirements 
 - Voltage unlocked in BIOS (tested on v906) - see more [here](https://github.com/Cr0wTom/Mi-Notebook-Pro-Mods) (“Enable CPU undervolting feature”).
