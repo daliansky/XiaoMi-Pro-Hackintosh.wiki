@@ -1,6 +1,7 @@
 # Undervolt
-Last Update: 14/12/2020
+Last Update: 03/01/2021
 - ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift_replace_kext.zip) not working on BigSur (11.x), looking to solve it!
+- Discussions about it: [Issue#524_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/524), [Issue#517_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/517), [Issue#44_sicreative/VoltageShift](https://github.com/sicreative/VoltageShift/issues/44).
 
 ## What is this?
 Undervolt is a well-known process done by enthusiasts to reduce the working voltage of the CPU (in this case) in order to obtain better results.
@@ -34,7 +35,12 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 ### Guide
 1. Download ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift_replace_kext.zip), unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
 
-2. Inside “voltageshift” folder you must write your password (of you login profile) in the files “voltage_info.command” and “voltage_set.command” where is said `“PutYourPasswordHere”`.
+2. Into the “voltageshift” folder run the following command in terminal (change the kext permissions):
+```shell
+sudo chown -R root:wheel VoltageShift.kext
+```
+
+3. Inside “voltageshift” folder you must write your password (of you login profile) in the files “voltage_info.command” and “voltage_set.command” where is said `“PutYourPasswordHere”`.
 	You can set your voltage in the file “voltage_set.command” on the line 4:
 	`echo "PutYourPasswordHere"|sudo -S ./voltageshift offset -100 -60 -100`, by order: decrease 100mV on CPU, decrease 60mV on GPU, decrease 100mV on Cache Memory (these values are stable, but you can execute the file and test others). Lately I have been using -107 -73 -107 (it’s stable for me, but for you may not be).
 
@@ -43,14 +49,14 @@ I made this guide in order to be as simple as possible and try to keep EFI clean
 	After execute the “voltage_set.command” file, you have, more or less, this output, you are good.
 	![voltageshift_set.command output](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/img/wiki_undervolt_1.png)
 
-3. Install the Power Manager App (download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing)), and import [my custom Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift-PowerManager_schedule_file_v2.zip) into the app.
+4. Install the Power Manager App (download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing)), and import [my custom Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift-PowerManager_schedule_file_v2.zip) into the app.
 	![Import Schedule File](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/img/wiki_undervolt_2.png)
 
-4. Confirm that you start the app (upper left corner).
+5. Confirm that you start the app (upper left corner).
 	
 ![Start the app](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/img/wiki_undervolt_3.png)
 
-5. That’s it :)
+6. That’s it :)
 
 
 ## Support
