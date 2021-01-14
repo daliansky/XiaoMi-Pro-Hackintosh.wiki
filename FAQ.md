@@ -39,9 +39,11 @@ A: First, in macOS, open `SysPref - Startup Disk`. Choose the target system.
 Then, open `/EFI/OC/config.plist`, and turn off `ShowPicker`.  
 When you want to switch OS, press `Esc` during startup to call the boot menu.
 
-**Q: [OC] How to enable startup chime?**
+**Q: [OC] How to enable startup chime? (TM1701 & TM1707)**
 
-A: If you are using macOS Big Sur, go to `SysPref - Sound` and turn on `Play sound on startup`.  
+A: Change `#AudioDxe.efi` to `AudioDxe.efi` in `config.plist - UEFI - Drivers`.  
+Enable `AudioSupport` in `config.plist - UEFI - Audio`.  
+If you are using macOS Big Sur, go to `SysPref - Sound` and turn on `Play sound on startup`.  
 For macOS version  < Big Sur, open `Terminal.app` and run `sudo nvram StartupMute=%00`.
 
 **Q: [OC] Can't use `Boot Camp`.**
@@ -54,9 +56,9 @@ A: Disable `CustomSMBIOSGuid` in `/OC/config.plist - Kernel - Quirks` and change
 A: Run `sudo kextcache -i /` in `Terminal.app` and then restart.
 
 ## HDMI
-**Q: Internal screen turns to black when plugging in an external monitor.**
+**Q: External screen does not respond if I plug in HDMI before startup.**
 
-A: To be honest, I have no idea why this happens, maybe related to framebuffer pipe. A workaround is to close the lids for about five seconds and reopen it.
+A: You have to re-plug it if you plugged it before startup
 
 ## Trackpad
 **Q: Trackpad is not working.**
