@@ -98,7 +98,5 @@
   - [OC-little](https://github.com/daliansky/OC-little)
 - [hieplpvip](https://github.com/hieplpvip)
   - [ASUS-ZENBOOK-HACKINTOSH](https://github.com/hieplpvip/ASUS-ZENBOOK-HACKINTOSH)
-- [khronokernel](https://github.com/khronokernel)
-  - [OpenCanopy-Big-Sur](https://github.com/khronokernel/OpenCanopy-Big-Sur)
 - [syscl](https://github.com/syscl)
   - [XPS9350-macOS](https://github.com/syscl/XPS9350-macOS)
