@@ -56,9 +56,9 @@ A: Disable `CustomSMBIOSGuid` in `/OC/config.plist - Kernel - Quirks` and change
 A: Run `sudo kextcache -i /` in `Terminal.app` and then restart.
 
 ## HDMI
-**Q: External screen does not respond if I plugged in HDMI before startup.**
+**Q: External screen does not respond.**
 
-A: You have to re-plug it if you plugged it before startup
+A: You have to re-plug it, or close the lid for about five seconds and reopen the lid.
 
 ## Trackpad
 **Q: Trackpad is not working.**
