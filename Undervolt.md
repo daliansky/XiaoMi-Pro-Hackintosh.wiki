@@ -1,6 +1,6 @@
 # Undervolt
 Last Update: 23/01/2021
-- Shared Files temporary down
+- Shared Files temporarily down
 - ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift_replace_kext.zip) not working (?) on BigSur (11.x), trying to clarify that!
 - Discussions about it: [Issue#524_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/524), [Issue#517_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/517), [Issue#44_sicreative/VoltageShift](https://github.com/sicreative/VoltageShift/issues/44).
 
