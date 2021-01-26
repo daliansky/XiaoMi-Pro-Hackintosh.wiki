@@ -151,10 +151,10 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
   - Carefully solder D+ and D- wires to the WLAN_LTE slot as [#7](https://github.com/stevezhengshiqi/XiaoMi-Pro/issues/7)
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
   - **For Clover users:**
-    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/main/ACPI/SSDT-USB-WLAN_LTEBT.aml)
+    - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/main/ACPI/KBL/SSDT-USB-WLAN_LTEBT.aml)
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
   - **For OC users:**
-    - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/main/ACPI/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
+    - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/main/ACPI/KBL/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
     - Open `/OC/config.plist`, change the following code:
 
 ```diff
