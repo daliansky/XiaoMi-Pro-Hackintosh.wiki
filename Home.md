@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/daliansky/XiaoMi-Pro-Hackintosh/raw/main/Docs/img/wiki_XiaoMiPro_home.jpg" alt="Xiaomi NoteBook Pro">
+<img src="https://github.com/daliansky/XiaoMi-Pro-Hackintosh/raw/main/Docs/img/wiki_XiaoMiPro_home.png" alt="Xiaomi NoteBook Pro">
 
 # Hackintosh Your Xiaomi NoteBook Pro
 **Home** | [[主页]]
