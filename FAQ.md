@@ -91,6 +91,7 @@ For OC users, open `/OC/config.plist` and change the following code:
 - <true/>
 + <false/>
 ```
+For OC users, they can also adjust `SetApfsTrimTimeout` to set trim timeout. See [OC Configuration](https://github.com/acidanthera/OpenCorePkg/blob/master/Docs/Configuration.pdf) for more information.
 
 ## Wi-Fi
 **Q: Wi-Fi is not working.**
