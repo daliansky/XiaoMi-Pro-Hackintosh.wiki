@@ -48,7 +48,9 @@ For macOS version  < Big Sur, open `Terminal.app` and run `sudo nvram StartupMut
 
 **Q: [OC] Can't use `Boot Camp`.**
 
-A: Disable `CustomSMBIOSGuid` in `/OC/config.plist - Kernel - Quirks` and change `PlatformInfo - UpdateSMBIOSMode` to `Create`. You may lose Windows and software's activation.
+A: Disable `CustomSMBIOSGuid` in `/OC/config.plist - Kernel - Quirks` and change `PlatformInfo - UpdateSMBIOSMode` to `Create`. You may lose Windows and software's activation.  
+For Clover users, open `/EFI/CLOVER/config.plist` and delete `DisableDrivers - ExFatDxe`.  
+For OC users, open `/EFI/OC/config.plist` and change `#ExFatDxe.efi` to `ExFatDxe.efi` in `config.plist - UEFI - Drivers`.
 
 ## Camera
 **Q: My system can't find the camera device.**
