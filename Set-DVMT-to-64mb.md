@@ -72,7 +72,7 @@ The following table is about some advanced BIOS configurations, thanks to [htmam
 | MSR LOCK | 0x2B | SETUP | 0x0:Disabled, 0x1:Enabled | 0x0 | 0x0 |
 | BIOS Lock | 0x17 | SETUP | 0x0:Disabled, 0x1:Enabled | 0x1| 0x0 |
 
-After modifying these configurations, you need to delete `framebuffer-stolenmem` in `config.plist`.
+After modifying these configurations, you need to delete `framebuffer-stolenmem` in `config.plist`:
 - Open `/EFI/CLOVER (or OC)/config.plist`, delete the following code:
 ```xml
   <key>framebuffer-stolenmem</key>
