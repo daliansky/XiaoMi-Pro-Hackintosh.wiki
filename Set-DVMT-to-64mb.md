@@ -79,7 +79,6 @@ After modifying these configurations, you need to delete `framebuffer-stolenmem`
   <data>AADgAQ==</data>
 ```
 
-
 ## Credits
 - [Rehabman](https://www.tonymacx86.com/members/rehabman.429483)
   - [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506)
