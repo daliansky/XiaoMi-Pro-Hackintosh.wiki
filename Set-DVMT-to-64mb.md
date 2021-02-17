@@ -5,6 +5,7 @@ However, I found that 32mb DVMT seems doesn't support 4K display even with `-cdf
 
 **ATTENTION: HDMI ports use HDMI 1.4 protocol, which means only support 4K 30Hz HDMI.**
 
+
 ## How to Install
 - [TM1701](#tm1701)
 - [TM1905](#tm1905)
@@ -79,8 +80,9 @@ After modifying these configurations, you need to delete `framebuffer-stolenmem`
   <data>AADgAQ==</data>
 ```
 
+
 ## Credits
 - [Rehabman](https://www.tonymacx86.com/members/rehabman.429483)
   - [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506)
 - [Cyb](http://4pda.ru/forum/index.php?showuser=914121) and [FallenChromium](https://github.com/FallenChromium) for efforts on 8th Gen model
-- [htmambo](https://github.com/htmambo) for efforts on 10th Gen model.
+- [htmambo](https://github.com/htmambo) for efforts on 10th Gen model
