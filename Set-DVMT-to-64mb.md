@@ -15,14 +15,14 @@ However, I found that 32mb DVMT seems doesn't support 4K display even with `-cdf
 After running those scripts, you need to remove some framebuffer patches:
 
 - **For both Clover and OC users:**
-- Open `/EFI/CLOVER (or OC)/config.plist`, delete the following code and restart:
+- Open `/EFI/CLOVER (or OC)/config.plist`, delete the following code:
 ```xml
     <key>framebuffer-fbmem</key>
     <data>AACQAA==</data>
     <key>framebuffer-stolenmem</key>
     <data>AAAwAQ==</data>
 ```
-- Then edit the `framebuffer-flags` to enable `FBEnableDynamicCDCLK`
+- Then edit the `framebuffer-flags` to enable `FBEnableDynamicCDCLK` and restart
 ```diff
     <key>framebuffer-flags</key>
 -   <data>CwfDAA==</data>
