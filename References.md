@@ -66,9 +66,10 @@
   - [AirportItlwm](https://github.com/OpenIntelWireless/itlwm)
   - [IntelBluetoothFirmware](https://github.com/OpenIntelWireless/IntelBluetoothFirmware)
 - [RehabMan](https://github.com/RehabMan)
-  - [EAPD-Codec-Commander](https://github.com/RehabMan/EAPD-Codec-Commander)
   - [OS-X-Null-Ethernet](https://github.com/RehabMan/OS-X-Null-Ethernet)
   - [SATA-unsupported](https://github.com/RehabMan/hack-tools/tree/master/kexts/SATA-unsupported.kext)
+- [Sniki](https://github.com/Sniki)
+  - [EAPD-Codec-Commander](https://github.com/Sniki/EAPD-Codec-Commander)
 - [VoodooI2C](https://github.com/VoodooI2C)
   - [VoodooI2C](https://github.com/VoodooI2C/VoodooI2C)
 
