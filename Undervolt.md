@@ -1,7 +1,7 @@
 # Undervolt
 Last Update: 23/01/2021
 - Power Manager app, download link updated! Zip Password: "WikiUndervolt1" (without quotes) - [here](https://mega.nz/folder/kSxySZCJ#6n8LB_4nquLPZU1MY0IClQ).
-- Discussions about it: [Issue#524_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/524), [Issue#517_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/517), [Issue#44_sicreative/VoltageShift](https://github.com/sicreative/VoltageShift/issues/44).
+- Discussions about undervolt: [Issue#524_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/524), [Issue#517_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/517), [Issue#44_sicreative/VoltageShift](https://github.com/sicreative/VoltageShift/issues/44).
 
 ## What is this?
 Undervolt is a well-known process done by enthusiasts to reduce the working voltage of the CPU (in this case) in order to obtain better results.
