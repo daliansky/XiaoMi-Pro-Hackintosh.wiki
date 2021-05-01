@@ -1,7 +1,6 @@
 # Undervolt
 Last Update: 23/01/2021
-- Shared Files temporarily down
-- ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift_replace_kext.zip) not working (?) on BigSur (11.x), trying to clarify that!
+- Power Manager app, download link updated! Zip Password: "WikiUndervolt1" (without quotes) - [here](https://mega.nz/folder/kSxySZCJ#6n8LB_4nquLPZU1MY0IClQ).
 - Discussions about it: [Issue#524_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/524), [Issue#517_daliansky/XiaoMi-Pro-Hackintosh](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/517), [Issue#44_sicreative/VoltageShift](https://github.com/sicreative/VoltageShift/issues/44).
 
 ## What is this?
@@ -26,13 +25,12 @@ As we can see, it’s a really safe process and can give us a good free improvem
 I made this guide in order to be as simple as possible and try to keep EFI clean. To achieve that, until now the best solution I found is to use an app (Power Manager) that activates the undervolt script (using the VoltageShift.kext) every time Mac is unlocked (after boot and after suspend). This app is very light on RAM (+-4MB). Other option is creating a LauchDaemon to run every 30min, more info [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/389#issuecomment-627668995 "Menchen Quote") and every 60min [here](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/issues/180).
 
 ### Compatibility
-- Not working on BigSur (?)
-- Confirmed working on Catalina
+- Confirmed working on Catalina and BigSur.
 
 
 ### Requirements 
 - Voltage unlocked in BIOS (tested on v906) - see more [here](https://github.com/Cr0wTom/Mi-Notebook-Pro-Mods) (“Enable CPU undervolting feature”).
-- Power Manager app, download [here](https://drive.google.com/file/d/1cT4nJJUh1cIgCDj0BRPxbi4T6xayAK8J/view?usp=sharing).
+- Power Manager app, download [here](https://mega.nz/folder/kSxySZCJ#6n8LB_4nquLPZU1MY0IClQ), Zip Password: "WikiUndervolt1" (without quotes).
 ### Guide
 1. Download ["VoltageShift_replace_kext.zip"](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/blob/main/Docs/Undervolt/VoltageShift_replace_kext.zip), unzip “voltageshift” folder and “VoltageShift-Documents_Folder.app” into your “Documents” folder.
 
