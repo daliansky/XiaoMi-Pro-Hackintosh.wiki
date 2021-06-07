@@ -81,19 +81,7 @@ Finally, delete `Pinyin - Simplified` and done.
 ## SSD
 **Q: Frequent KPs on some NVMe SSDs.**
 
-A: It's probably due to the incompatibility of `NVMeFix` on your NVMe SSD. You can try to delete this kext.  
-For Clover users, delete `NVMeFix.kext` in `/CLOVER/kexts/Other/`.  
-For OC users, open `/OC/config.plist` and change the following code:
-```diff
-  <key>BundlePath</key>
-  <string>NVMeFix.kext</string>
-  <key>Comment</key>
-  <string>NVMe patches</string>
-  <key>Enabled</key>
-- <true/>
-+ <false/>
-```
-For OC users, they can also adjust `SetApfsTrimTimeout` to set trim timeout. See [OC Configuration](https://github.com/acidanthera/OpenCorePkg/blob/master/Docs/Configuration.pdf) for more information.
+A: For OC users, they can adjust `SetApfsTrimTimeout` to set trim timeout. See [dortania/bugtracker#192](https://github.com/dortania/bugtracker/issues/192) for more information.
 
 ## Wi-Fi
 **Q: Wi-Fi is not working.**
