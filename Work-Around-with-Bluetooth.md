@@ -15,11 +15,11 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
     - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with `SSDT-USB-USBBT.aml`
     - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
       - These steps are for disabling the internal Bluetooth
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmPatchRAM3.kext`, `BrcmBluetoothInjector.kext`, and `BrcmFirmwareData.kext` to `/CLOVER/kexts/Other/`
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BlueToolFixup.kext` (macOS12), `BrcmBluetoothInjector.kext` (< macOS12), `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/CLOVER/kexts/Other/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
     - Rebuild kextcache and restart
   - **For OC users:**
     - Add `SSDT-USB-USBBT.aml` to `/OC/ACPI/`
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext`, `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BlueToolFixup.kext` (macOS12), `BrcmBluetoothInjector.kext` (< macOS12), `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
     - Open `/OC/config.plist`, change the following code:
 
 ```diff
