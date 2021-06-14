@@ -33,12 +33,12 @@ After running those scripts, you need to remove some framebuffer patches:
     <key>AAPL,ig-platform-id</key>
 -   <data>AAAWWQ==</data>
 +   <data>BQAcWQ==</data>
-    <key>AAPL,slot-name</key>
-    <string>Internal</string>
     <key>complete-modeset-framebuffers</key>
     <data>AAAAAAAAAAE=</data>
     <key>device-id</key>
     <data>FlkAAA==</data>
+    <key>enable-max-pixel-clock-override</key>
+    <data>AQAAAA==</data>
     <key>force-online</key>
     <data>AQAAAA==</data>
     <key>force-online-framebuffers</key>
