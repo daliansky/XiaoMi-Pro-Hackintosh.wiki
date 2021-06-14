@@ -92,6 +92,24 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>Arch</key>
 	<string>x86_64</string>
 	<key>BundlePath</key>
+	<string>BlueToolFixup.kext</string>
+	<key>Comment</key>
+	<string></string>
+	<key>Enabled</key>
+	<true/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/BlueToolFixup</string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string>21.0.0</string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
+<dict>
+	<key>Arch</key>
+	<string>x86_64</string>
+	<key>BundlePath</key>
 	<string>BrcmBluetoothInjector.kext</string>
 	<key>Comment</key>
 	<string></string>
@@ -100,7 +118,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>20.99.99</string>
 	<key>MinKernel</key>
 	<string>14.0.0</string>
 	<key>PlistPath</key>
