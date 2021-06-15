@@ -13,7 +13,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
   - Buy and insert a supported BT dongle model from [BrcmPatchRAM README](https://github.com/acidanthera/BrcmPatchRAM/tree/master/README.md)
   - **For Clover users:**
     - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with `SSDT-USB-USBBT.aml`
-    - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
+    - Delete `BlueToolFixup.kext`, `IntelBluetoothFirmware.kext`, and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/`
       - These steps are for disabling the internal Bluetooth
     - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BlueToolFixup.kext` (macOS12), `BrcmBluetoothInjector.kext` (< macOS12), `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/CLOVER/kexts/Other/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
     - Rebuild kextcache and restart
@@ -51,6 +51,25 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>Arch</key>
 	<string>x86_64</string>
 	<key>BundlePath</key>
+	<string>BlueToolFixup.kext</string>
+	<key>Comment</key>
+	<string>Force BlueTool to skip firmware update on Monterey</string>
+	<key>Enabled</key>
+-	<true/>
++	<false/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/BlueToolFixup</string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string>21.0.0</string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
+<dict>
+	<key>Arch</key>
+	<string>x86_64</string>
+	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
 	<key>Comment</key>
 	<string>Bluetooth</string>
@@ -79,7 +98,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>20.99.99</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -88,24 +107,6 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 ```
 - Also, add these code into `Kernel - Add` section: **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
 ```xml
-<dict>
-	<key>Arch</key>
-	<string>x86_64</string>
-	<key>BundlePath</key>
-	<string>BlueToolFixup.kext</string>
-	<key>Comment</key>
-	<string></string>
-	<key>Enabled</key>
-	<true/>
-	<key>ExecutablePath</key>
-	<string>Contents/MacOS/BlueToolFixup</string>
-	<key>MaxKernel</key>
-	<string></string>
-	<key>MinKernel</key>
-	<string>21.0.0</string>
-	<key>PlistPath</key>
-	<string>Contents/Info.plist</string>
-</dict>
 <dict>
 	<key>Arch</key>
 	<string>x86_64</string>
@@ -161,6 +162,29 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 ```
+- For macOS12, re-enable `BlueToolFixup` is necessary: **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
+```diff
+<dict>
+	<key>Arch</key>
+	<string>x86_64</string>
+	<key>BundlePath</key>
+	<string>BlueToolFixup.kext</string>
+	<key>Comment</key>
+	<string>Force BlueTool to skip firmware update on Monterey</string>
+	<key>Enabled</key>
+-	<false/>
++	<true/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/BlueToolFixup</string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string>21.0.0</string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
+```
+
 ---
 
 
@@ -170,7 +194,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
   - **For Clover users:**
     - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/main/ACPI/KBL/SSDT-USB-WLAN_LTEBT.aml)
-    - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
+    - Delete `BlueToolFixup.kext`, `IntelBluetoothFirmware.kext`, and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/`
   - **For OC users:**
     - Add [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/main/ACPI/KBL/SSDT-USB-WLAN_LTEBT.aml) to `/OC/ACPI/` 
     - Open `/OC/config.plist`, change the following code:
@@ -204,6 +228,25 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>Arch</key>
 	<string>x86_64</string>
 	<key>BundlePath</key>
+	<string>BlueToolFixup.kext</string>
+	<key>Comment</key>
+	<string>Force BlueTool to skip firmware update on Monterey</string>
+	<key>Enabled</key>
+-	<true/>
++	<false/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/BlueToolFixup</string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string>21.0.0</string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
+<dict>
+	<key>Arch</key>
+	<string>x86_64</string>
+	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
 	<key>Comment</key>
 	<string>Bluetooth</string>
@@ -232,7 +275,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>20.99.99</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -248,7 +291,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
   - **For Clover users:**
     - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with `SSDT-USB-FingerBT.aml`
-    - Delete `IntelBluetoothFirmware.kext` and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/Other/`
+    - Delete `BlueToolFixup.kext`, `IntelBluetoothFirmware.kext`, and `IntelBluetoothInjector.kext` in `/CLOVER/kexts/`
   - **For OC users:**
     - Add `SSDT-USB-FingerBT.aml` to `/OC/ACPI/`
     - Open `/OC/config.plist`, change the following code:
@@ -282,6 +325,25 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>Arch</key>
 	<string>x86_64</string>
 	<key>BundlePath</key>
+	<string>BlueToolFixup.kext</string>
+	<key>Comment</key>
+	<string>Force BlueTool to skip firmware update on Monterey</string>
+	<key>Enabled</key>
+-	<true/>
++	<false/>
+	<key>ExecutablePath</key>
+	<string>Contents/MacOS/BlueToolFixup</string>
+	<key>MaxKernel</key>
+	<string></string>
+	<key>MinKernel</key>
+	<string>21.0.0</string>
+	<key>PlistPath</key>
+	<string>Contents/Info.plist</string>
+</dict>
+<dict>
+	<key>Arch</key>
+	<string>x86_64</string>
+	<key>BundlePath</key>
 	<string>IntelBluetoothFirmware.kext</string>
 	<key>Comment</key>
 	<string>Bluetooth</string>
@@ -310,7 +372,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>20.99.99</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
