@@ -184,7 +184,6 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<string>Contents/Info.plist</string>
 </dict>
 ```
-
 ---
 
 
