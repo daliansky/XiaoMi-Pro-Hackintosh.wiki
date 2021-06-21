@@ -8,6 +8,7 @@ However, I found that 32mb DVMT seems doesn't support 4K display even with `-cdf
 
 ## How to Install
 - [TM1701](#tm1701)
+- [TM1707](#tm1707)
 - [TM1905](#tm1905)
 
 ### TM1701
@@ -60,6 +61,18 @@ After running those scripts, you need to remove some framebuffer patches:
 -   <key>framebuffer-con2-flags</key>
 -   <data>xwMAAA==</data>
 ```
+
+### TM1707
+The following table is about some advanced BIOS configurations, thanks to [goodyttoor](https://github.com/goodyttoor).
+
+| Item | Address | Options |
+| ----- | ----- | ----- |
+| DVMT Pre-Allocated | 0xDF | 0x1: 32M (default), 0x2: 64M (recommend) |
+| DVMT Total Gfx Mem | 0xE0 | 0x1: 128M, 0x2: 256M (default), 0x3: MAX (recommend) |
+| CFG Lock | 0x3C | 0x0: Disabled (recommend), 0x1: Enabled (default) |
+| BIOS Lock | 0x17 | 0x0: Disabled (recommend), 0x1: Enabled (default) |
+
+Then refer to [TM1701](#tm1701) to edit `config.plist`.
 
 ### TM1905
 The following table is about some advanced BIOS configurations, thanks to [htmambo](https://github.com/htmambo).
