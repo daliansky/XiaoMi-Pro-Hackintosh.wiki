@@ -31,5 +31,5 @@ After that, you should disable MSR 0xE2 patches.
 - [Acidanthera](https://github.com/acidanthera)
   - ~[AptioFixPkg](https://github.com/acidanthera/AptioFixPkg)~
   - [OpenCorePkg](https://github.com/acidanthera/OpenCorePkg)
-- [Cyb](http://4pda.ru/forum/index.php?showuser=914121) and [FallenChromium](https://github.com/FallenChromium) for efforts on 8th Gen model
+- [Cyb](http://4pda.ru/forum/index.php?showuser=914121), [FallenChromium](https://github.com/FallenChromium), and [goodyttoor](https://github.com/goodyttoor) for efforts on 8th Gen model
 - [htmambo](https://github.com/htmambo) for efforts on 10th Gen model
