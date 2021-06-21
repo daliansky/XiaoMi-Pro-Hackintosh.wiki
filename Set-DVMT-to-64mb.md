@@ -97,5 +97,5 @@ After modifying these configurations, you need to delete `framebuffer-stolenmem`
 ## Credits
 - [Rehabman](https://www.tonymacx86.com/members/rehabman.429483)
   - [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506)
-- [Cyb](http://4pda.ru/forum/index.php?showuser=914121) and [FallenChromium](https://github.com/FallenChromium) for efforts on 8th Gen model
+- [Cyb](http://4pda.ru/forum/index.php?showuser=914121), [FallenChromium](https://github.com/FallenChromium), and [goodyttoor](https://github.com/goodyttoor) for efforts on 8th Gen model
 - [htmambo](https://github.com/htmambo) for efforts on 10th Gen model
