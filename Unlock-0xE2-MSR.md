@@ -8,7 +8,9 @@ CFG Lock option is available on most APTIO V firmware, although it may be hidden
 
 **TM1701:** [Cyb](http://4pda.ru/forum/index.php?showuser=914121) and [FallenChromium](https://github.com/FallenChromium) created script to unlock. Please download [DVMT_and_0xE2_fix](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/tree/main/BIOS/TM1701/DVMT_and_0xE2_fix) and read [README](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/tree/main/BIOS/TM1701/DVMT_and_0xE2_fix/README.md) to unlock.
 
-**TM1905:** Use the [configuration table](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/tree/main/BIOS#how-to-unlock-better-performance-1) with `RU.efi` to unlock CFG LOCK.
+**TM1707:** Use the [configuration table](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/tree/main/BIOS#how-to-unlock-better-performance-1) with `RU.efi` to unlock CFG LOCK.
+
+**TM1905:** Use the [configuration table](https://github.com/daliansky/XiaoMi-Pro-Hackintosh/tree/main/BIOS#how-to-unlock-better-performance-2) with `RU.efi` to unlock CFG LOCK.
 
 After that, you should disable MSR 0xE2 patches.
 -  For Clover users, change the following code to disable MSR 0xE2 patch:
