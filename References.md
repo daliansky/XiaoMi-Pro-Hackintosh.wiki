@@ -51,6 +51,9 @@
 
 ## Kexts Used
 
+- [0xFireWolf](https://github.com/0xFireWolf)
+  - [RealtekCardReader](https://github.com/0xFireWolf/RealtekCardReader)
+  - [RealtekCardReaderFriend](https://github.com/0xFireWolf/RealtekCardReaderFriend)
 - [Acidanthera](https://github.com/acidanthera)
   - [AppleALC](https://github.com/acidanthera/AppleALC)
   - [BrcmPatchRAM](https://github.com/acidanthera/BrcmPatchRAM)
