@@ -20,6 +20,7 @@
   - [使用AppleALC声卡仿冒驱动AppleHDA的正确姿势](https://blog.daliansky.net/Use-AppleALC-sound-card-to-drive-the-correct-posture-of-AppleHDA.html)
 - [dortania](https://github.com/dortania)
   - [Fixing iMessage and other services with OpenCore](https://dortania.github.io/OpenCore-Post-Install/universal/iservices.html)
+  - [Fixing Sleep](https://dortania.github.io/OpenCore-Post-Install/universal/sleep.html)
 - [EMlyDinEsH](https://osxlatitude.com/profile/7370-emlydinesh)
   - [Complete AppleHDA Patching Guide](https://osxlatitude.com/forums/topic/1946-complete-applehda-patching-guide)
 - [headkaze](https://www.insanelymac.com/forum/profile/1364628-headkaze)
