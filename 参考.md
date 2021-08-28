@@ -74,7 +74,7 @@
   - [EFICheckDisabler](https://github.com/RehabMan/hack-tools/tree/master/kexts/EFICheckDisabler.kext)
   - [OS-X-Null-Ethernet](https://github.com/RehabMan/OS-X-Null-Ethernet)
   - [SATA-unsupported](https://github.com/RehabMan/hack-tools/tree/master/kexts/SATA-unsupported.kext)
-- [Sniki](https://github.com/Sniki)
+- [RehabMan](https://github.com/RehabMan) & [Sniki](https://github.com/Sniki)
   - [EAPD-Codec-Commander](https://github.com/Sniki/EAPD-Codec-Commander)
 - [VoodooI2C](https://github.com/VoodooI2C)
   - [VoodooI2C](https://github.com/VoodooI2C/VoodooI2C)
