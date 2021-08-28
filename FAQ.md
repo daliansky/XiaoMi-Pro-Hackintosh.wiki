@@ -57,6 +57,11 @@ For OC users, open `/EFI/OC/config.plist` and change `#ExFatDxe.efi` to `ExFatDx
 
 A: Run `sudo kextcache -i /` in `Terminal.app` and then restart.
 
+## Graphics
+**Q: Glitches happen when I use Chrome to play video in full screen, but Safari is good.**
+
+A: Go to `System Preferences - Displays - Color`, uncheck `Show profiles for this display only`, and choose `sRGB IEC61966-2.1`.
+
 ## HDMI
 **Q: External screen does not respond.**
 
@@ -86,7 +91,7 @@ A: For OC users, they can adjust `SetApfsTrimTimeout` to set trim timeout. See [
 ## Wi-Fi
 **Q: Wi-Fi is not working.**
 
-A: Read [[Drive Native Intel Wireless Card]]. If you have a bad network experience, you can turn to use a USB WiFi dongle or insert a supported wireless card into M.2 slot. More information can be viewed in [Xiaomi Mi Notebook Pro High Sierra 10.13.6](https://www.tonymacx86.com/threads/guide-xiaomi-mi-notebook-pro-high-sierra-10-13-6.242724).
+A: For macOS version below Big Sur, please use [Hackintool](https://github.com/headkaze/Hackintool) to rebuild kextcache and restart. If you have a bad network experience, you can turn to use a USB WiFi dongle or insert a supported wireless card into M.2 slot. More information can be viewed in [Xiaomi Mi Notebook Pro High Sierra 10.13.6](https://www.tonymacx86.com/threads/guide-xiaomi-mi-notebook-pro-high-sierra-10-13-6.242724).
 
 **Q: Location Service/AirDrop/Handoff is not working.**
 
