@@ -96,7 +96,7 @@
 
 ## Special Thanks to
 
-- [agassecond](https://github.com/agassecond), [FallenChromium](https://github.com/FallenChromium), [htmambo](https://github.com/htmambo), [jackxuechen](https://github.com/jackxuechen), [Javmain](https://github.com/javmain), [johnnync13](https://github.com/johnnync13), [IlikemacOS](https://github.com/IlikemacOS), [ManuGithubSteam](https://github.com/ManuGithubSteam), [MarFre22](https://github.com/MarFre22), [Menchen](https://github.com/Menchen), [Pasi-Studio](https://github.com/Pasi-Studio), [qeeqez](https://github.com/qeeqez), and [williambj1](https://github.com/williambj1)
+- [agasecond](https://github.com/agasecond), [FallenChromium](https://github.com/FallenChromium), [htmambo](https://github.com/htmambo), [jackxuechen](https://github.com/jackxuechen), [Javmain](https://github.com/javmain), [johnnync13](https://github.com/johnnync13), [IlikemacOS](https://github.com/IlikemacOS), [ManuGithubSteam](https://github.com/ManuGithubSteam), [MarFre22](https://github.com/MarFre22), [Menchen](https://github.com/Menchen), [Pasi-Studio](https://github.com/Pasi-Studio), [qeeqez](https://github.com/qeeqez), and [williambj1](https://github.com/williambj1)
 
 
 ## Other
