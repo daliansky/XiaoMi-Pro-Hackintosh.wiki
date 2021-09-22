@@ -20,6 +20,11 @@ A: Native Intel Bluetooth is [not working well](https://github.com/daliansky/Xia
 
 A: If you have black screen for five minutes and get no response from the device, please force restart your laptop(Long press power button) and choose `Boot macOS Install from ~` entry.
 
+**Q: Stuck on Apple logo.**
+
+A: A reset of NVRAM is recommended. For Clover users, press `Fn+F11` when you are in Clover boot page.  
+For OC users, press `Esc` to enter the boot menu during startup. Then, press `Space` key and choose `Reset NVRAM`.
+
 **Q: Device is locked by `Find My Mac`.**
 
 A: For Clover users, press `Fn+F11` when you are in Clover boot page. Then Clover will refresh `nvram.plist`, and lock message should be removed.  
@@ -86,7 +91,8 @@ Finally, delete `Pinyin - Simplified` and done.
 ## SSD
 **Q: Frequent KPs on some NVMe SSDs.**
 
-A: For OC users, they can adjust `SetApfsTrimTimeout` to set trim timeout. See [dortania/bugtracker#192](https://github.com/dortania/bugtracker/issues/192) for more information.
+A: For OC users, they can adjust `SetApfsTrimTimeout` to set trim timeout. See [dortania/bugtracker#192](https://github.com/dortania/bugtracker/issues/192) for more information.  
+Also, if you see kernel panic messages like `NVMe Kernel Panic CSTS=0xffffffff`, add `forceRenderStandby=0` in `config - NVRAM - Add - 7CXXX - boot-args` (OpenCore) or `config - Boot - Arguments` (Clover).
 
 ## Wi-Fi
 **Q: Wi-Fi is not working.**
