@@ -23,7 +23,7 @@ A: If you have black screen for five minutes and get no response from the device
 **Q: Stuck on Apple logo.**
 
 A: A reset of NVRAM is recommended. For Clover users, press `Fn+F11` when you are in Clover boot page.  
-For OC users, press `Esc` to enter the boot menu during startup. Then, press `Space` key and choose `Reset NVRAM`.
+For OC users, press `Space` key when you are in OpenCore boot page and choose `Reset NVRAM`.
 
 **Q: Device is locked by `Find My Mac`.**
 
