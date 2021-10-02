@@ -75,7 +75,8 @@ A: You have to re-plug it, or close the lid for about five seconds and reopen th
 ## Trackpad
 **Q: Trackpad is not working.**
 
-A: You need to rebuild the kext cache after every system update. Use `Kext Utility.app` or type `sudo kextcache -i /` in `Terminal.app`. Then restart. If this still doesn't work, try to press `F9` or warm reboot from Windows.
+A: You need to rebuild the kext cache after every system update. Use `Kext Utility.app` or type `sudo kextcache -i /` in `Terminal.app`. Then restart. If this still doesn't work, try to press `F9` or warm reboot from Windows.  
+Also, make sure to uncheck `Ignore built-in trackpad when ...` in `SysPref - Accessibility - Pointer Control`
 
 **Q: I can't click to drag or right click using the trackpad.**
 
