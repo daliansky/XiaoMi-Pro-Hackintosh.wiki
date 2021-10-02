@@ -77,9 +77,9 @@ A: You have to re-plug it, or close the lid for about five seconds and reopen th
 
 A: You need to rebuild the kext cache after every system update. Use `Kext Utility.app` or type `sudo kextcache -i /` in `Terminal.app`. Then restart. If this still doesn't work, try to press `F9` or warm reboot from Windows.
 
-**Q: I can't click to drag files using the trackpad.**
+**Q: I can't click to drag or right click using the trackpad.**
 
-A: Starts from [VoodooI2C v2.4.1](https://github.com/alexandred/VoodooI2C/releases/tag/2.4.1), the click down action is emulated to force touch, which causes the failure of click down and drag gestures. You can turn off `Force Click` in `SysPref - Trackpad` or choose `three finger drag` in `SysPref - Accessibility - Mouse & Trackpad - Trackpad Options`.
+A: Starts from [VoodooI2C v2.4.1](https://github.com/alexandred/VoodooI2C/releases/tag/2.4.1), the click down action is emulated to force touch, which causes the failure of click down and drag and right click gestures. You can turn off `Force Click` in `SysPref - Trackpad`, and I recommend enabling `three finger drag` in `SysPref - Accessibility - Mouse & Trackpad - Trackpad Options`.
 
 ## Keyboard
 **Q: Caps Lock is not working.**
