@@ -20,10 +20,10 @@ A: Native Intel Bluetooth is [not working well](https://github.com/daliansky/Xia
 
 A: If you have black screen for five minutes and get no response from the device, please force restart your laptop(Long press power button) and choose `Boot macOS Install from ~` entry.
 
-**Q: Stuck on Apple logo.**
+**Q: Stuck on Apple logo or fail to boot.**
 
 A: A reset of NVRAM is recommended. For Clover users, press `Fn+F11` when you are in Clover boot page.  
-For OC users, press `Space` key when you are in OpenCore boot page and choose `Reset NVRAM`.
+For OC users, press `Space` key when you are in OpenCore boot page and choose `Reset NVRAM`. If this does not work, you can try to set `SecureBootModel` to `Disabled` in `config.plist`.
 
 **Q: Device is locked by `Find My Mac`.**
 
