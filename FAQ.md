@@ -11,9 +11,13 @@ NOTE: `PM981` SSD's model number starts with `MZVLB`, and `PM961` SSD's model nu
 A: If headphones or microphones are not working, please use [ALCPlugFix](https://github.com/daliansky/XiaoMi-Pro/tree/main/ALCPlugFix/README.md). You may need to replug headphones after every boot. Also, you should avoid hot restart from Windows.
 
 ## Bluetooth
-**Q: Bluetooth is not working after long sleep or hard restart.**
+**Q: Intel Bluetooth can not connect to many devices.**
 
-A: Native Intel Bluetooth is [not working well](https://github.com/daliansky/XiaoMi-Pro/issues/50) in macOS. You can disable it, use a USB BT dongle, or solder D+ and D- wires to the WLAN_LTE slot. See [[Work Around with Bluetooth]].
+A: Native Intel Bluetooth has a [compatibility issue with Bluetooth 4.x devices](https://github.com/OpenIntelWireless/IntelBluetoothFirmware/issues/51) below macOS12. You can upgrade to macOS12, or use a USB BT dongle, or solder D+ and D- wires to the WLAN_LTE slot. See [[Work Around with Bluetooth]].
+
+**Q: Intel Bluetooth does not work on macOS12.**
+
+A: For an unknown reason, Intel Bluetooth can not work with some SMBIOS models on macOS12 (e.g. MacBookPro15,4). You can change `SystemProductName (OC) / ProductName (Clover)` to `MacBookPro15,2` in `config.plist`.
 
 ## Boot
 **Q: The screen turns to black and has no response during the updating process.**
