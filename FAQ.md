@@ -106,4 +106,9 @@ A: Location Service/AirDrop/Handoff needs a supported internal wireless card to 
 
 **Q: New internal wireless card's speed is low after wake.**
 
-A: Open SysPref - EnergySaver - PowerAdapter, and uncheck `Wake for Wi-Fi network access`.
+A: Open `SysPref - EnergySaver - PowerAdapter`, and uncheck `Wake for Wi-Fi network access`.
+
+## Other
+**Q: Can not receive OEM update.**
+
+A: For OC users, on macOS11+, `SecureBootModel` has to be `Default` to get OEM update from SysPref. However, some machines can not boot when `SecureBootModel=Default`. In this case, go to `App Store` and search `Monterey (or newer macOS)`.
