@@ -1,5 +1,5 @@
 ## Introduction
-According to [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506), "[a] common problem with Broadwell/Skylake/KabyLake is relatively small DVMT-prealloc setting by PC OEMs. The Apple framebuffer kexts generally assume 64mb or larger, and most PC OEMs use only 32mb." In this way, we patch the framebuffer to fit within the 32mb DVMT-prealloc in the build.
+According to [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506), "[a] common problem with Broadwell/Skylake/KabyLake is relatively small DVMT-prealloc setting by PC OEMs. The Apple framebuffer kexts generally assume 64mb or larger, and most PC OEMs use only 32mb." So we patched the framebuffer in EFI to fit within the 32mb DVMT-prealloc in the build.
 
 However, I found that 32mb DVMT seems doesn't support 4K display even with `-cdfon` boot argument in the XiaoMi-Pro case. Set DVMT to 64mb and remove some framebuffer patches could let our hacks natively support 4K.
 
@@ -28,38 +28,6 @@ After running those scripts, you need to remove some framebuffer patches:
     <key>framebuffer-flags</key>
 -   <data>CwfDAA==</data>
 +   <data>CwfjAA==</data>
-```
-- Optional, change `ig-platform-id` to `0x05001c59` (macOS version > 10.14) to enhance graphic performance
-```diff
-    <key>AAPL,ig-platform-id</key>
--   <data>AAAWWQ==</data>
-+   <data>BQAcWQ==</data>
-    <key>complete-modeset-framebuffers</key>
-    <data>AAAAAAAAAAE=</data>
-    <key>device-id</key>
-    <data>FlkAAA==</data>
-    <key>enable-max-pixel-clock-override</key>
-    <data>AQAAAA==</data>
-    <key>force-online</key>
-    <data>AQAAAA==</data>
-    <key>force-online-framebuffers</key>
-    <data>AAAAAAAAAAE=</data>
--   <key>framebuffer-con0-enable</key>
--   <data>AQAAAA==</data>
--   <key>framebuffer-con0-flags</key>
--   <data>mAQAAA==</data>
-    <key>framebuffer-con1-enable</key>
-    <data>AQAAAA==</data>
--   <key>framebuffer-con1-flags</key>
--   <data>xwMAAA==</data>
-    <key>framebuffer-con1-pipe</key>
-    <data>CgAAAA==</data>
-    <key>framebuffer-con1-type</key>
-    <data>AAgAAA==</data>
-    <key>framebuffer-con2-enable</key>
-    <data>AQAAAA==</data>
--   <key>framebuffer-con2-flags</key>
--   <data>xwMAAA==</data>
 ```
 
 ### TM1707
