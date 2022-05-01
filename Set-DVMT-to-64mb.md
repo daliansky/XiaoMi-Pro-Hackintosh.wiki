@@ -1,5 +1,5 @@
 ## Introduction
-According to [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506), "[a] common problem with Broadwell/Skylake/KabyLake is relatively small DVMT-prealloc setting by PC OEMs. The Apple framebuffer kexts generally assume 64mb or larger, and most PC OEMs use only 32mb." So we patched the framebuffer in EFI to fit within the 32mb DVMT-prealloc in the build.
+According to [[Guide] Alternative to the minStolenSize patch with 32mb DVMT-prealloc](https://www.tonymacx86.com/threads/guide-alternative-to-the-minstolensize-patch-with-32mb-dvmt-prealloc.221506), "[a] common problem with Broadwell/Skylake/KabyLake is relatively small DVMT-prealloc setting by PC OEMs. The Apple framebuffer kexts generally assume 64mb or larger, and most PC OEMs use only 32mb." So we patched the framebuffer in EFI to fit within the 32mb DVMT-prealloc.
 
 However, I found that 32mb DVMT seems doesn't support 4K display even with `-cdfon` boot argument in the XiaoMi-Pro case. Set DVMT to 64mb and remove some framebuffer patches could let our hacks natively support 4K.
 
