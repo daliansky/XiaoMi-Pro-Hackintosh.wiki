@@ -44,7 +44,7 @@ A: First, in macOS, open `SysPref - Startup Disk`. Choose the target system.
 Then, open `/EFI/OC/config.plist`, and turn off `ShowPicker`.  
 When you want to switch OS, press `Esc` during startup to call the boot menu.
 
-**Q: [OC] How to not make the OpenCore the default bootloader?
+**Q: [OC] How to not make the OpenCore the default bootloader?**
 
 A: Open `config.plist` and change value of `LauncherOption` from `Full` to `System`.
 
