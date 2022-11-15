@@ -38,6 +38,10 @@ A: Many people met this problem by using the new version of `AptioMemoryFix.efi`
 
 A: It is not recommended to enable `FileVault`. You can press `Fn+F3` in the Clover boot page and choose the icon with `FileVault`. Then you can boot in the system and disable `FileVault`.
 
+**Q: [OC] Bootpicker does not show icons.**
+
+A: Open `/EFI/OC/config.plist`, and turn off `UEFI - Output - ProvideConsoleGop`.  
+
 **Q: [OC] How to skip the boot menu and automatically boot into the system?**
 
 A: First, in macOS, open `SysPref - Startup Disk`. Choose the target system.  
