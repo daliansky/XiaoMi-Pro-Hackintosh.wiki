@@ -12,9 +12,7 @@
 
 ## Step 1 - Download macOS image
 
-- There are so many macOS image resources if you google it. Choose one you like from the search results.
-- I prefer to download from https://mirrors.dtops.cc/iso/MacOS/daliansky_macos/
-<img src="https://github.com/daliansky/XiaoMi-Pro-Hackintosh/raw/main/Docs/img/wiki_Installation_1.JPG" alt="Download Image">&nbsp;
+- There are so many macOS image resources if you google it. Choose one you like from the search results. No recommendation given here.
 
 
 ## Step 2 - Format U-disk with the macOS image
