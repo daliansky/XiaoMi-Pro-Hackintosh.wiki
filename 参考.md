@@ -26,6 +26,8 @@
   - [Fixing buggy MAT Support](https://github.com/dreamwhite/dell-inspiron-5370-hackintosh/blob/master/Docs/SysReport/README.md)
 - [EMlyDinEsH](https://osxlatitude.com/profile/7370-emlydinesh)
   - [Complete AppleHDA Patching Guide](https://osxlatitude.com/forums/topic/1946-complete-applehda-patching-guide)
+- [EliteMacx86](https://elitemacx86.com/members/elitemacx86.1)
+  - [How to Fix DMAR Table on macOS | Memory Mapping](https://elitemacx86.com/threads/how-to-fix-dmar-table-on-macos-memory-mapping.964)
 - [headkaze](https://www.insanelymac.com/forum/profile/1364628-headkaze)
   - [Hackintool v3.x.x](https://www.insanelymac.com/forum/topic/335018-hackintool-v3xx)
   - [Intel Framebuffer patching using WhateverGreen](https://www.insanelymac.com/forum/topic/334899-intel-framebuffer-patching-using-whatevergreen)
