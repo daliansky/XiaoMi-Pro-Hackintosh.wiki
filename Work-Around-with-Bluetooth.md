@@ -17,13 +17,13 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
     - Rebuild kextcache and restart
   - **For OC users:**
     - Add `SSDT-USB-USBBT.aml` to `/OC/ACPI/`
-    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BlueToolFixup.kext` (macOS12), `BrcmBluetoothInjector.kext` (< macOS12), `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
+    - [Download](https://github.com/acidanthera/BrcmPatchRAM/releases) and add `BrcmBluetoothInjector.kext` (< macOS12), `BrcmFirmwareData.kext`, and `BrcmPatchRAM3.kext` to `/OC/Kexts/` **(Don't need to do this step if you just want to disable the embedded Intel Bluetooth)**
     - Open `/OC/config.plist`, change the following code:
 
 ```diff
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(Native Bluetooth)</string>
+	<string>USB ports customization(Native Bluetooth)</string>
 	<key>Enabled</key>
 -	<true/>
 +	<false/>
@@ -35,7 +35,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 ```diff
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(Disable native Bluetooth)</string>
+	<string>USB ports customization(Disable native Bluetooth)</string>
 	<key>Enabled</key>
 -	<false/>
 +	<true/>
@@ -218,7 +218,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 ```diff
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(Native Bluetooth)</string>
+	<string>USB ports customization(Native Bluetooth)</string>
 	<key>Enabled</key>
 -	<true/>
 +	<false/>
@@ -230,7 +230,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 ```diff
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(WLAN_LTE Bluetooth)</string>
+	<string>USB ports customization(WLAN_LTE Bluetooth)</string>
 	<key>Enabled</key>
 -	<false/>
 +	<true/>
@@ -334,7 +334,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 ```diff
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(Native Bluetooth)</string>
+	<string>USB ports customization(Native Bluetooth)</string>
 	<key>Enabled</key>
 -	<true/>
 +	<false/>
@@ -346,7 +346,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 ```diff
 <dict>
 	<key>Comment</key>
-	<string>USB power injection and customization(Fingerprint Bluetooth)</string>
+	<string>USB ports customization(Fingerprint Bluetooth)</string>
 	<key>Enabled</key>
 -	<false/>
 +	<true/>
