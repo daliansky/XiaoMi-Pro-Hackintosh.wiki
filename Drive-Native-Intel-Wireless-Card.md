@@ -49,7 +49,7 @@ The latest release of `HeliPort` can be found at the following link:
 - Then, unzip the pack you downloaded and copy `AirportItlwm.kext` to `/EFI/CLOVER/kexts/Other` or `/EFI/OC/Kexts/`.
 
 #### For Clover users
-- Open `/EFI/CLOVER/config.plist` and add the following code to `KernelAndKextPatches - ForceKextsToLoad`:
+- If macOS version >= 10.13 but < 11, open `/EFI/CLOVER/config.plist` and add the following code to `KernelAndKextPatches - ForceKextsToLoad`:
 ```xml
 <key>ForceKextsToLoad</key>
 <array>
