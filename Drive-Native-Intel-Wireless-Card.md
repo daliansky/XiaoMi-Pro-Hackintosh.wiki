@@ -31,7 +31,7 @@ The latest release of `HeliPort` can be found at the following link:
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/itlwm</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -109,7 +109,7 @@ The latest release of `HeliPort` can be found at the following link:
 		<key>Identifier</key>
 		<string>com.apple.driver.corecapture</string>
 		<key>MaxKernel</key>
-		<string>19.99.99</string>
+		<string>19.9.9</string>
 		<key>MinKernel</key>
 		<string>17.0.0</string>
 		<key>PlistPath</key>
@@ -129,7 +129,7 @@ The latest release of `HeliPort` can be found at the following link:
 		<key>Identifier</key>
 		<string>com.apple.iokit.IO80211Family</string>
 		<key>MaxKernel</key>
-		<string>19.99.99</string>
+		<string>19.9.9</string>
 		<key>MinKernel</key>
 		<string>17.0.0</string>
 		<key>PlistPath</key>
