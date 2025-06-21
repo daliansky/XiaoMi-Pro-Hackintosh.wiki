@@ -7,7 +7,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 
 ---
 
-### Insert a USB Bluetooth / Disable the original one {#insert-a-usb-bluetooth--disable-the-original-one}
+### Insert a USB Bluetooth / Disable the original one
   - Buy and insert a supported BT dongle model from [BrcmPatchRAM README](https://github.com/acidanthera/BrcmPatchRAM/tree/master/README.md)
   - **For Clover users:**
     - Replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with `SSDT-USB-USBBT.aml`
