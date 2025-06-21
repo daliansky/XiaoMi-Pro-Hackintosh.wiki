@@ -58,7 +58,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/BlueToolFixup</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>21.0.0</string>
 	<key>PlistPath</key>
@@ -77,7 +77,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/IntelBTPatcher</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -96,7 +96,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/IntelBluetoothFirmware</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -115,7 +115,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string>20.99.99</string>
+	<string>20.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -136,7 +136,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string>20.99.99</string>
+	<string>20.9.9</string>
 	<key>MinKernel</key>
 	<string>14.0.0</string>
 	<key>PlistPath</key>
@@ -154,7 +154,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/BrcmFirmwareData</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>14.0.0</string>
 	<key>PlistPath</key>
@@ -172,7 +172,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/BrcmPatchRAM3</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>19.0.0</string>
 	<key>PlistPath</key>
@@ -194,7 +194,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/BlueToolFixup</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>21.0.0</string>
 	<key>PlistPath</key>
@@ -253,7 +253,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/BlueToolFixup</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>21.0.0</string>
 	<key>PlistPath</key>
@@ -272,7 +272,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/IntelBTPatcher</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -291,7 +291,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/IntelBluetoothFirmware</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -310,7 +310,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string>20.99.99</string>
+	<string>20.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -369,7 +369,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/BlueToolFixup</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>21.0.0</string>
 	<key>PlistPath</key>
@@ -388,7 +388,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/IntelBTPatcher</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -407,7 +407,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string>Contents/MacOS/IntelBluetoothFirmware</string>
 	<key>MaxKernel</key>
-	<string></string>
+	<string>25.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
@@ -426,7 +426,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 	<key>ExecutablePath</key>
 	<string></string>
 	<key>MaxKernel</key>
-	<string>20.99.99</string>
+	<string>20.9.9</string>
 	<key>MinKernel</key>
 	<string>16.0.0</string>
 	<key>PlistPath</key>
