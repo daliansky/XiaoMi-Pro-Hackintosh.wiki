@@ -70,7 +70,7 @@ Thanks all the help and support!
 Not in any order, thank you all by your contribution to the issues above:
 - [@fladnaG86](https://github.com/fladnaG86)
 - [@Menchen](https://github.com/Menchen)
-- [@stevezhengshiqi](https://github.com/stevezhengshiqi)
+- [@stevezz3](https://github.com/stevezz3)
 - [@ManuGithubSteam](https://github.com/ManuGithubSteam)
 - [@artemis77799](https://github.com/artemis77799)
 - [@MidnightSong](https://github.com/MidnightSong)
