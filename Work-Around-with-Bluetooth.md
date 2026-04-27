@@ -206,7 +206,7 @@ Thanks to [zxystd](https://github.com/zxystd) for providing [IntelBluetoothFirmw
 
 ### Solder D+ and D- wires to the WLAN_LTE slot (TM1701 Only)
   - Buy and insert a supported internal wireless card(e.g. BCM943602CS) in M.2 slot
-  - Carefully solder D+ and D- wires to the WLAN_LTE slot as [#7](https://github.com/stevezhengshiqi/XiaoMi-Pro/issues/7)
+  - Carefully solder D+ and D- wires to the WLAN_LTE slot as [#7](https://github.com/stevezz3/XiaoMi-Pro/issues/7)
   - Go to Windows, run `Device Manager` to check whether the soldering is success or not
   - **For Clover users:**
     - If success, replace `/CLOVER/ACPI/patched/SSDT-USB.aml` with [SSDT-USB-WLAN_LTEBT.aml](https://raw.githubusercontent.com/daliansky/XiaoMi-Pro-Hackintosh/main/ACPI/KBL/SSDT-USB-WLAN_LTEBT.aml)
